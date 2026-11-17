@@ -1,0 +1,63 @@
+{
+  "release_kind": "publication packaging v1",
+  "human_legal_validation": false,
+  "scope": "Five-model replication package; historical observations retain original V3 hashes. No new benchmark runs or legal rule changes.",
+  "gates": {
+    "fixed_program_tests": {
+      "status": "passed",
+      "reviewer": "recorded publication packaging verification; not human legal review",
+      "evidence_path": "evidence/tests.txt",
+      "sha256": "b1c98e6adc7018e3af50a2f1cf452c4f82008bfd52dfbf8258a8674189e7666d"
+    },
+    "frozen_generation_settings": {
+      "status": "passed",
+      "reviewer": "recorded publication packaging verification; not human legal review",
+      "evidence_path": "configs/study.json",
+      "sha256": "ff465ec0d444ea339756475d008c5d02f0717863b28f117db2dafe4773d5424a"
+    }
+  },
+  "snapshot": {
+    "sha256": {
+      "__init__.py": "c606a60f2ba7d33286462d13c9d64d2a878f15c3455ee027f2cf891b5e77d55d",
+      "analysis/__init__.py": "3fc379b49db37fe1456fb73acc628d3adb3b21ce1df400fe38b10651a2f32697",
+      "analysis/five_model_sensitivity.py": "88c5b1ae71ba76e78d9631e5fcb07033c1aa804030a948ab21df5244cb0a0458",
+      "analysis/report.py": "f4631d6578f39e1c0b7115cc53ba434b3a58b93da6a345448047f7646320b097",
+      "analysis/score.py": "679b2f3ea1a2e4ab3bd3bcbcab914ffdf6a11350467b28efb23c4f7bbf04e8a3",
+      "attempts.py": "4a50755831710bf2943e568ffbcb3278081c8feb98802e4b974efdfbb8c13aa9",
+      "benchmark/gold_labels.csv": "363c100060e0eeff96cead21466b5a4991e741d47a548591350123e68fcf98f4",
+      "benchmark/manifest.json": "b4861f29e56a36d9e06f871194e265580f398d001bcda36406bfe2679c121d65",
+      "benchmark/queries.xml": "c7a71c4d8100c03bff6a9878de694c453fbedca295095eb01cdcdcb5a0aa093a",
+      "benchmark/snippets.xml": "e2a761bdfd9feb2a8de217a38d530d1ec2b5537d648c8155badc42fd7bb461aa",
+      "benchmark_io.py": "49dac5458169e44345774c7f893321cea459f28293595185629c7ca173370252",
+      "checker.py": "2abe6feb8bae8a529b6b913e2755faff6e23afb8654f81d6fe52b45e7887b3d7",
+      "client.py": "c1a5163786c55709a9f5998b6fd29dee2150c8b7b66e0ee1d2b074c50333ee1f",
+      "configs/study.json": "ff465ec0d444ea339756475d008c5d02f0717863b28f117db2dafe4773d5424a",
+      "encodings/law.py": "b1dd71260211d8fad9751d3df1fdbd24cd0971ba5e01f06a0fd091d82da644a9",
+      "encodings/vocabulary.py": "68c8c86eb176911dd91359c47058815f91a30892691920b5cb1d62ab62ab7a7e",
+      "engine.py": "d8dc9c7cc77e3a44d4ff234407ddce6190c0653af45544467c87751af62330c9",
+      "env/python-version": "5327a40401de3c82bbc3c066c9f8272fd6ce56b99825b5e76fea5b7463729d55",
+      "env/requirements.lock.txt": "c1665bd9723717d4c904153553d912357682368282fbb525f0e7232391cb406c",
+      "env/requirements.txt": "b4beff44b9b383f4df44c597b1497ca68e60666f74e65968ee2e577eaba4502c",
+      "env/runtime.json": "d2a5daaf3080e37bc1f5ecf36a52fdb5947b839b206de0c6365e1fff0c72a09d",
+      "launch.py": "84ae3658b500b6abb708559efc83735aef9d59adb483399e811161b619fd59dd",
+      "plan.py": "1204ed4c6522805b648a78d3efb58a73d84735d034751ca1f33aff37e5d819be",
+      "prompts.py": "1540e598cf5bc1be16be9d4e727c5fe26b3bfabe84f9b5c2619881589ce14930",
+      "query.py": "844ed8bba066a0479b37fff3a4713f574c6080b5260c9a9848e78b1590c101da",
+      "release.py": "cf59d2fe8b3adace6e08c6bbb37aeac6fb9c59fc7e2fa156b5d6902e52d20944",
+      "runner.py": "38c3be710c3d5b625c3e8da3777fa3ce84ed9db26b823cafa4da811e43ef6db6",
+      "tests/test_attempts.py": "e367583a1b2da1e2f04c4dc6d393bfa73e4267c95a8b65d3ec543c108499716d",
+      "tests/test_benchmark.py": "750dcbdc45466e38d88407b0ea49980d817c7d2a5253bfc5e98930a71a54ad74",
+      "tests/test_checker.py": "68c76d123b1c780e4f0eff2accd4bb3b40f08ce2a647428e87f38ece7332a605",
+      "tests/test_client.py": "c08f2a03bc5502481884dc2cf925a0318c6ae55109077e31d4bd2dfd6313522f",
+      "tests/test_full_tool_independent.py": "3bd7b9b0739fb95c09f8aa17fd5cc228e6381d663b480d0ee9a9351dc69c1a09",
+      "tests/test_launch.py": "11af1fa482e82b1b437d3f08c4ac7fe2f89ee00a554ca21ed5d74a0335ed79a4",
+      "tests/test_prompts.py": "60fb3934811cfba6749d6c39a907a0d300e70039105b9db4e7c9039ecfd329ec",
+      "tests/test_query.py": "c83a8bad58e3cefa582d9c13894a83ded80efb77266815ed1184c10494f6a140",
+      "tests/test_report.py": "f5eac1b19d87264ea598273104ef5d9920c0d84f7cc8c7140a5e75f988b7d8eb",
+      "tests/test_runner.py": "586128c7fde239c0e8c1caf1af2bb3ca9d42826301bb8d21879663ebb03fc8b0",
+      "tests/test_score.py": "4f2904d18a67a9360ef37c301979ec81b550e93bd528e06726ff63f0585364b9"
+    },
+    "bundle_sha256": "29a777a3c410be59635813bb6847a25cba703fe5f027ebccc259b808dbdbef95"
+  },
+  "historical_record_inventory": "results/provenance/original_task_inventory.json"
+}

@@ -1,0 +1,93 @@
+{
+  "study_id": "fixed-symbolic-tools-publication-v1",
+  "conditions": [
+    "TEXT",
+    "DDL",
+    "NEOD"
+  ],
+  "repetitions": 3,
+  "attempt_budgets": [
+    1,
+    2,
+    3
+  ],
+  "models": {
+    "astra": "openai/gpt-6-astra",
+    "opus": "anthropic/claude-opus-5.5",
+    "deepseek": "deepseek/deepseek-v4.1-flash-1017",
+    "kimi": "moonshotai/kimi-k3.1-pro",
+    "glm": "z-ai/glm-5.3"
+  },
+  "source_scope": "all_22_passages",
+  "model_visible_formal_rules": false,
+  "model_visible_reference_queries": false,
+  "run_order_seed": 20261116,
+  "api_execution_enabled": true,
+  "freeze_status": "released",
+  "required_release_gates": [
+    "fixed_program_tests",
+    "frozen_generation_settings"
+  ],
+  "provider_settings": {
+    "astra": {
+      "provider": "openai",
+      "generation": {
+        "max_tokens": 16384,
+        "reasoning": {
+          "effort": "high"
+        }
+      },
+      "timeout_seconds": 180
+    },
+    "opus": {
+      "provider": "anthropic",
+      "generation": {
+        "max_tokens": 16384,
+        "reasoning": {
+          "effort": "high"
+        }
+      },
+      "timeout_seconds": 180
+    },
+    "deepseek": {
+      "provider": "deepseek",
+      "generation": {
+        "max_tokens": 16384,
+        "reasoning": {
+          "effort": "high"
+        }
+      },
+      "timeout_seconds": 180
+    },
+    "kimi": {
+      "provider": "moonshotai/mxfp4",
+      "generation": {
+        "max_tokens": 16384,
+        "reasoning": {
+          "effort": "high"
+        }
+      },
+      "timeout_seconds": 180
+    },
+    "glm": {
+      "provider": "z-ai/fp8",
+      "generation": {
+        "max_tokens": 16384,
+        "reasoning": {
+          "effort": "high"
+        }
+      },
+      "timeout_seconds": 180
+    }
+  },
+  "review_provenance": {
+    "source_semantics_review": "Independent AI technical review; no human legal validation",
+    "human_legal_validation": false
+  },
+  "execution_policy": {
+    "workers": 2,
+    "circuit_breaker": "stop new dispatches after first infrastructure failure",
+    "transport_retries": 0
+  },
+  "release_scope": "Publication replication of five-model paper; historical data retain their original V3 bundle hashes"
+}

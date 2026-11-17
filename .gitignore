@@ -3,6 +3,7 @@
 .env
 .env.*
 !.env.example
+baseline_LLMs/.env
 
 # Python
 .venv/
@@ -20,6 +21,18 @@ __pycache__/
 
 # Archived experiment runs
 old_verification_outputs/
+
+# Consolidated legacy experiment (large local artifacts remain uncommitted)
+old_exp/.venv/
+old_exp/baseline_LLMs/.env
+old_exp/baseline_LLMs/results/
+old_exp/baseline_LLMs/runs/
+old_exp/old_verification_outputs/
+old_exp/outputs/
+old_exp/runs/verification/
+old_exp/runs/offline_replay_*/
+old_exp/runs/verification_full_pilot/
+old_exp/runs/*.zip
 
 # Raw experiment outputs (review before publishing)
 runs/verification/

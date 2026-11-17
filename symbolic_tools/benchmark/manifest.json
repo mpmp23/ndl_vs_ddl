@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "authority": "queries.xml supplies situation/hypothesis; gold_labels.csv is offline-only",
+  "expected_questions": 20,
+  "expected_scenarios": 15,
+  "expected_passages": 22,
+  "expected_labels": {
+    "Entailment": 7,
+    "Contradiction": 7,
+    "NotMentioned": 6
+  },
+  "sha256": {
+    "gold_labels.csv": "363c100060e0eeff96cead21466b5a4991e741d47a548591350123e68fcf98f4",
+    "queries.xml": "c7a71c4d8100c03bff6a9878de694c453fbedca295095eb01cdcdcb5a0aa093a",
+    "snippets.xml": "e2a761bdfd9feb2a8de217a38d530d1ec2b5537d648c8155badc42fd7bb461aa"
+  },
+  "excluded_auxiliary_source": "Root scenarios.csv differs for S003,S005,S006,S008,S009,S011,S015; intentionally not copied."
+}

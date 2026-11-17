@@ -1,0 +1,2454 @@
+{
+  "study_id": "fixed-symbolic-tools-v3",
+  "planned_tasks": 900,
+  "present_records": 900,
+  "final_scores": [
+    {
+      "model": "astra",
+      "condition": "DDL",
+      "total": 60,
+      "present": 60,
+      "correct": 60,
+      "valid_final": 60,
+      "fallback_correct": 0,
+      "tool_valid": 60,
+      "tool_correct": 57,
+      "tool_final_agree": 57,
+      "final_accuracy": 1.0,
+      "final_coverage": 1.0,
+      "macro_f1": 1.0,
+      "tool_accuracy": 0.95,
+      "confusion": [
+        {
+          "gold": "Contradiction",
+          "prediction": "Contradiction",
+          "count": 21
+        },
+        {
+          "gold": "Entailment",
+          "prediction": "Entailment",
+          "count": 21
+        },
+        {
+          "gold": "NotMentioned",
+          "prediction": "NotMentioned",
+          "count": 18
+        }
+      ]
+    },
+    {
+      "model": "astra",
+      "condition": "NEOD",
+      "total": 60,
+      "present": 60,
+      "correct": 60,
+      "valid_final": 60,
+      "fallback_correct": 0,
+      "tool_valid": 60,
+      "tool_correct": 52,
+      "tool_final_agree": 52,
+      "final_accuracy": 1.0,
+      "final_coverage": 1.0,
+      "macro_f1": 1.0,
+      "tool_accuracy": 0.8666666666666667,
+      "confusion": [
+        {
+          "gold": "Contradiction",
+          "prediction": "Contradiction",
+          "count": 21
+        },
+        {
+          "gold": "Entailment",
+          "prediction": "Entailment",
+          "count": 21
+        },
+        {
+          "gold": "NotMentioned",
+          "prediction": "NotMentioned",
+          "count": 18
+        }
+      ]
+    },
+    {
+      "model": "astra",
+      "condition": "TEXT",
+      "total": 60,
+      "present": 60,
+      "correct": 54,
+      "valid_final": 60,
+      "fallback_correct": 0,
+      "tool_valid": 0,
+      "tool_correct": 0,
+      "tool_final_agree": 0,
+      "final_accuracy": 0.9,
+      "final_coverage": 1.0,
+      "macro_f1": 0.8916666666666666,
+      "tool_accuracy": null,
+      "confusion": [
+        {
+          "gold": "Contradiction",
+          "prediction": "Contradiction",
+          "count": 21
+        },
+        {
+          "gold": "Entailment",
+          "prediction": "Entailment",
+          "count": 21
+        },
+        {
+          "gold": "NotMentioned",
+          "prediction": "Contradiction",
+          "count": 6
+        },
+        {
+          "gold": "NotMentioned",
+          "prediction": "NotMentioned",
+          "count": 12
+        }
+      ]
+    },
+    {
+      "model": "deepseek",
+      "condition": "DDL",
+      "total": 60,
+      "present": 60,
+      "correct": 57,
+      "valid_final": 59,
+      "fallback_correct": 0,
+      "tool_valid": 60,
+      "tool_correct": 54,
+      "tool_final_agree": 51,
+      "final_accuracy": 0.95,
+      "final_coverage": 0.9833333333333333,
+      "macro_f1": 0.9571363429092568,
+      "tool_accuracy": 0.9,
+      "confusion": [
+        {
+          "gold": "Contradiction",
+          "prediction": "Contradiction",
+          "count": 20
+        },
+        {
+          "gold": "Contradiction",
+          "prediction": "Failure",
+          "count": 1
+        },
+        {
+          "gold": "Entailment",
+          "prediction": "Entailment",
+          "count": 21
+        },
+        {
+          "gold": "NotMentioned",
+          "prediction": "Contradiction",
+          "count": 2
+        },
+        {
+          "gold": "NotMentioned",
+          "prediction": "NotMentioned",
+          "count": 16
+        }
+      ]
+    },
+    {
+      "model": "deepseek",
+      "condition": "NEOD",
+      "total": 60,
+      "present": 60,
+      "correct": 55,
+      "valid_final": 60,
+      "fallback_correct": 0,
+      "tool_valid": 60,
+      "tool_correct": 24,
+      "tool_final_agree": 21,
+      "final_accuracy": 0.9166666666666666,
+      "final_coverage": 1.0,
+      "macro_f1": 0.9123793609477596,
+      "tool_accuracy": 0.4,
+      "confusion": [
+        {
+          "gold": "Contradiction",
+          "prediction": "Contradiction",
+          "count": 21
+        },
+        {
+          "gold": "Entailment",
+          "prediction": "Entailment",
+          "count": 20
+        },
+        {
+          "gold": "Entailment",
+          "prediction": "NotMentioned",
+          "count": 1
+        },
+        {
+          "gold": "NotMentioned",
+          "prediction": "Contradiction",
+          "count": 4
+        },
+        {
+          "gold": "NotMentioned",
+          "prediction": "NotMentioned",
+          "count": 14
+        }
+      ]
+    },
+    {
+      "model": "deepseek",
+      "condition": "TEXT",
+      "total": 60,
+      "present": 60,
+      "correct": 49,
+      "valid_final": 60,
+      "fallback_correct": 0,
+      "tool_valid": 0,
+      "tool_correct": 0,
+      "tool_final_agree": 0,
+      "final_accuracy": 0.8166666666666667,
+      "final_coverage": 1.0,
+      "macro_f1": 0.7841509433962264,
+      "tool_accuracy": null,
+      "confusion": [
+        {
+          "gold": "Contradiction",
+          "prediction": "Contradiction",
+          "count": 21
+        },
+        {
+          "gold": "Entailment",
+          "prediction": "Entailment",
+          "count": 21
+        },
+        {
+          "gold": "NotMentioned",
+          "prediction": "Contradiction",
+          "count": 11
+        },
+        {
+          "gold": "NotMentioned",
+          "prediction": "NotMentioned",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "model": "glm",
+      "condition": "DDL",
+      "total": 60,
+      "present": 60,
+      "correct": 56,
+      "valid_final": 59,
+      "fallback_correct": 0,
+      "tool_valid": 60,
+      "tool_correct": 53,
+      "tool_final_agree": 55,
+      "final_accuracy": 0.9333333333333333,
+      "final_coverage": 0.9833333333333333,
+      "macro_f1": 0.9405878674171357,
+      "tool_accuracy": 0.8833333333333333,
+      "confusion": [
+        {
+          "gold": "Contradiction",
+          "prediction": "Contradiction",
+          "count": 20
+        },
+        {
+          "gold": "Contradiction",
+          "prediction": "Failure",
+          "count": 1
+        },
+        {
+          "gold": "Entailment",
+          "prediction": "Entailment",
+          "count": 18
+        },
+        {
+          "gold": "Entailment",
+          "prediction": "NotMentioned",
+          "count": 3
+        },
+        {
+          "gold": "NotMentioned",
+          "prediction": "NotMentioned",
+          "count": 18
+        }
+      ]
+    },
+    {
+      "model": "glm",
+      "condition": "NEOD",
+      "total": 60,
+      "present": 60,
+      "correct": 47,
+      "valid_final": 57,
+      "fallback_correct": 0,
+      "tool_valid": 60,
+      "tool_correct": 30,
+      "tool_final_agree": 38,
+      "final_accuracy": 0.7833333333333333,
+      "final_coverage": 0.95,
+      "macro_f1": 0.8053140096618359,
+      "tool_accuracy": 0.5,
+      "confusion": [
+        {
+          "gold": "Contradiction",
+          "prediction": "Contradiction",
+          "count": 15
+        },
+        {
+          "gold": "Contradiction",
+          "prediction": "Failure",
+          "count": 3
+        },
+        {
+          "gold": "Contradiction",
+          "prediction": "NotMentioned",
+          "count": 3
+        },
+        {
+          "gold": "Entailment",
+          "prediction": "Entailment",
+          "count": 14
+        },
+        {
+          "gold": "Entailment",
+          "prediction": "NotMentioned",
+          "count": 7
+        },
+        {
+          "gold": "NotMentioned",
+          "prediction": "NotMentioned",
+          "count": 18
+        }
+      ]
+    },
+    {
+      "model": "glm",
+      "condition": "TEXT",
+      "total": 60,
+      "present": 60,
+      "correct": 44,
+      "valid_final": 59,
+      "fallback_correct": 0,
+      "tool_valid": 0,
+      "tool_correct": 0,
+      "tool_final_agree": 0,
+      "final_accuracy": 0.7333333333333333,
+      "final_coverage": 0.9833333333333333,
+      "macro_f1": 0.6575276575276575,
+      "tool_accuracy": null,
+      "confusion": [
+        {
+          "gold": "Contradiction",
+          "prediction": "Contradiction",
+          "count": 21
+        },
+        {
+          "gold": "Entailment",
+          "prediction": "Entailment",
+          "count": 20
+        },
+        {
+          "gold": "Entailment",
+          "prediction": "Failure",
+          "count": 1
+        },
+        {
+          "gold": "NotMentioned",
+          "prediction": "Contradiction",
+          "count": 12
+        },
+        {
+          "gold": "NotMentioned",
+          "prediction": "Entailment",
+          "count": 3
+        },
+        {
+          "gold": "NotMentioned",
+          "prediction": "NotMentioned",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "model": "kimi",
+      "condition": "DDL",
+      "total": 60,
+      "present": 60,
+      "correct": 59,
+      "valid_final": 60,
+      "fallback_correct": 0,
+      "tool_valid": 60,
+      "tool_correct": 56,
+      "tool_final_agree": 55,
+      "final_accuracy": 0.9833333333333333,
+      "final_coverage": 1.0,
+      "macro_f1": 0.9827242524916944,
+      "tool_accuracy": 0.9333333333333333,
+      "confusion": [
+        {
+          "gold": "Contradiction",
+          "prediction": "Contradiction",
+          "count": 21
+        },
+        {
+          "gold": "Entailment",
+          "prediction": "Entailment",
+          "count": 21
+        },
+        {
+          "gold": "NotMentioned",
+          "prediction": "Contradiction",
+          "count": 1
+        },
+        {
+          "gold": "NotMentioned",
+          "prediction": "NotMentioned",
+          "count": 17
+        }
+      ]
+    },
+    {
+      "model": "kimi",
+      "condition": "NEOD",
+      "total": 60,
+      "present": 60,
+      "correct": 57,
+      "valid_final": 60,
+      "fallback_correct": 0,
+      "tool_valid": 60,
+      "tool_correct": 26,
+      "tool_final_agree": 29,
+      "final_accuracy": 0.95,
+      "final_coverage": 1.0,
+      "macro_f1": 0.9495622263914947,
+      "tool_accuracy": 0.43333333333333335,
+      "confusion": [
+        {
+          "gold": "Contradiction",
+          "prediction": "Contradiction",
+          "count": 19
+        },
+        {
+          "gold": "Contradiction",
+          "prediction": "NotMentioned",
+          "count": 2
+        },
+        {
+          "gold": "Entailment",
+          "prediction": "Entailment",
+          "count": 20
+        },
+        {
+          "gold": "Entailment",
+          "prediction": "NotMentioned",
+          "count": 1
+        },
+        {
+          "gold": "NotMentioned",
+          "prediction": "NotMentioned",
+          "count": 18
+        }
+      ]
+    },
+    {
+      "model": "kimi",
+      "condition": "TEXT",
+      "total": 60,
+      "present": 60,
+      "correct": 48,
+      "valid_final": 60,
+      "fallback_correct": 0,
+      "tool_valid": 0,
+      "tool_correct": 0,
+      "tool_final_agree": 0,
+      "final_accuracy": 0.8,
+      "final_coverage": 1.0,
+      "macro_f1": 0.7592592592592592,
+      "tool_accuracy": null,
+      "confusion": [
+        {
+          "gold": "Contradiction",
+          "prediction": "Contradiction",
+          "count": 21
+        },
+        {
+          "gold": "Entailment",
+          "prediction": "Entailment",
+          "count": 21
+        },
+        {
+          "gold": "NotMentioned",
+          "prediction": "Contradiction",
+          "count": 12
+        },
+        {
+          "gold": "NotMentioned",
+          "prediction": "NotMentioned",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "model": "opus",
+      "condition": "DDL",
+      "total": 60,
+      "present": 60,
+      "correct": 59,
+      "valid_final": 60,
+      "fallback_correct": 0,
+      "tool_valid": 60,
+      "tool_correct": 56,
+      "tool_final_agree": 57,
+      "final_accuracy": 0.9833333333333333,
+      "final_coverage": 1.0,
+      "macro_f1": 0.9828609096901779,
+      "tool_accuracy": 0.9333333333333333,
+      "confusion": [
+        {
+          "gold": "Contradiction",
+          "prediction": "Contradiction",
+          "count": 21
+        },
+        {
+          "gold": "Entailment",
+          "prediction": "Entailment",
+          "count": 20
+        },
+        {
+          "gold": "Entailment",
+          "prediction": "NotMentioned",
+          "count": 1
+        },
+        {
+          "gold": "NotMentioned",
+          "prediction": "NotMentioned",
+          "count": 18
+        }
+      ]
+    },
+    {
+      "model": "opus",
+      "condition": "NEOD",
+      "total": 60,
+      "present": 60,
+      "correct": 57,
+      "valid_final": 60,
+      "fallback_correct": 0,
+      "tool_valid": 60,
+      "tool_correct": 42,
+      "tool_final_agree": 45,
+      "final_accuracy": 0.95,
+      "final_coverage": 1.0,
+      "macro_f1": 0.9487179487179488,
+      "tool_accuracy": 0.7,
+      "confusion": [
+        {
+          "gold": "Contradiction",
+          "prediction": "Contradiction",
+          "count": 21
+        },
+        {
+          "gold": "Entailment",
+          "prediction": "Entailment",
+          "count": 18
+        },
+        {
+          "gold": "Entailment",
+          "prediction": "NotMentioned",
+          "count": 3
+        },
+        {
+          "gold": "NotMentioned",
+          "prediction": "NotMentioned",
+          "count": 18
+        }
+      ]
+    },
+    {
+      "model": "opus",
+      "condition": "TEXT",
+      "total": 60,
+      "present": 60,
+      "correct": 47,
+      "valid_final": 60,
+      "fallback_correct": 0,
+      "tool_valid": 0,
+      "tool_correct": 0,
+      "tool_final_agree": 0,
+      "final_accuracy": 0.7833333333333333,
+      "final_coverage": 1.0,
+      "macro_f1": 0.7297681908399806,
+      "tool_accuracy": null,
+      "confusion": [
+        {
+          "gold": "Contradiction",
+          "prediction": "Contradiction",
+          "count": 21
+        },
+        {
+          "gold": "Entailment",
+          "prediction": "Entailment",
+          "count": 21
+        },
+        {
+          "gold": "NotMentioned",
+          "prediction": "Contradiction",
+          "count": 12
+        },
+        {
+          "gold": "NotMentioned",
+          "prediction": "Entailment",
+          "count": 1
+        },
+        {
+          "gold": "NotMentioned",
+          "prediction": "NotMentioned",
+          "count": 5
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "model": "astra",
+      "condition": "DDL",
+      "planned": 60,
+      "missing_records": 0,
+      "unfinished_records": 0,
+      "resources": {
+        "all": {
+          "calls": 131,
+          "known_dollars": 11.02184226,
+          "missing_dollars_calls": 0,
+          "total_dollars": 11.02184226,
+          "known_input_tokens": 1000340,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 1000340,
+          "known_output_tokens": 41936,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 41936,
+          "known_call_seconds": 1087.1373803734314,
+          "missing_duration_calls": 0
+        },
+        "query": {
+          "calls": 71,
+          "known_dollars": 4.772479635,
+          "missing_dollars_calls": 0,
+          "total_dollars": 4.772479635,
+          "known_input_tokens": 528169,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 528169,
+          "known_output_tokens": 33720,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 33720,
+          "known_call_seconds": 803.0574592466,
+          "missing_duration_calls": 0
+        },
+        "final": {
+          "calls": 60,
+          "known_dollars": 6.249362625,
+          "missing_dollars_calls": 0,
+          "total_dollars": 6.249362625,
+          "known_input_tokens": 472171,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 472171,
+          "known_output_tokens": 8216,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 8216,
+          "known_call_seconds": 284.0799211268313,
+          "missing_duration_calls": 0
+        }
+      },
+      "tool_prefixes": {
+        "buckets": {
+          "1": {
+            "total": 60,
+            "covered": 49,
+            "correct": 47,
+            "coverage": 0.8166666666666667,
+            "tool_accuracy": 0.7833333333333333,
+            "selective_accuracy": 0.9591836734693877,
+            "entered": 60,
+            "submitted": 60,
+            "first_successes": 49,
+            "incremental_recovery": 0.8166666666666667,
+            "execution_errors": 11,
+            "execution_error_rate": 0.18333333333333332,
+            "statuses": {
+              "Contradiction": 21,
+              "Entailment": 14,
+              "NotMentioned": 14,
+              "invalid_request": 11
+            },
+            "known_dollars": 4.424036265,
+            "unpriced_resource_records": 60,
+            "input_tokens": 441462,
+            "output_tokens": 29770,
+            "seconds": 719.4170124090742,
+            "unobserved_traces": 0
+          },
+          "2": {
+            "total": 60,
+            "covered": 60,
+            "correct": 57,
+            "coverage": 1.0,
+            "tool_accuracy": 0.95,
+            "selective_accuracy": 0.95,
+            "entered": 11,
+            "submitted": 11,
+            "first_successes": 11,
+            "incremental_recovery": 1.0,
+            "execution_errors": 0,
+            "execution_error_rate": 0.0,
+            "statuses": {
+              "Contradiction": 21,
+              "Entailment": 18,
+              "NotMentioned": 21
+            },
+            "known_dollars": 4.772479635,
+            "unpriced_resource_records": 71,
+            "input_tokens": 528169,
+            "output_tokens": 33720,
+            "seconds": 805.2195971158799,
+            "unobserved_traces": 0
+          },
+          "3": {
+            "total": 60,
+            "covered": 60,
+            "correct": 57,
+            "coverage": 1.0,
+            "tool_accuracy": 0.95,
+            "selective_accuracy": 0.95,
+            "entered": 0,
+            "submitted": 0,
+            "first_successes": 0,
+            "incremental_recovery": null,
+            "execution_errors": 0,
+            "execution_error_rate": null,
+            "statuses": {
+              "Contradiction": 21,
+              "Entailment": 18,
+              "NotMentioned": 21
+            },
+            "known_dollars": 4.772479635,
+            "unpriced_resource_records": 71,
+            "input_tokens": 528169,
+            "output_tokens": 33720,
+            "seconds": 805.2195971158799,
+            "unobserved_traces": 0
+          }
+        },
+        "transitions": {
+          "invalid_request->NotMentioned": 7,
+          "invalid_request->Entailment": 4
+        }
+      },
+      "trace_provenance": {
+        "complete_trace": 60
+      }
+    },
+    {
+      "model": "astra",
+      "condition": "NEOD",
+      "planned": 60,
+      "missing_records": 0,
+      "unfinished_records": 0,
+      "resources": {
+        "all": {
+          "calls": 120,
+          "known_dollars": 13.855519755,
+          "missing_dollars_calls": 0,
+          "total_dollars": 13.855519755,
+          "known_input_tokens": 1007052,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 1007052,
+          "known_output_tokens": 83419,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 83419,
+          "known_call_seconds": 1956.6267875395715,
+          "missing_duration_calls": 0
+        },
+        "query": {
+          "calls": 60,
+          "known_dollars": 6.690766005,
+          "missing_dollars_calls": 0,
+          "total_dollars": 6.690766005,
+          "known_input_tokens": 465102,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 465102,
+          "known_output_tokens": 74155,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 74155,
+          "known_call_seconds": 1640.9199455797207,
+          "missing_duration_calls": 0
+        },
+        "final": {
+          "calls": 60,
+          "known_dollars": 7.16475375,
+          "missing_dollars_calls": 0,
+          "total_dollars": 7.16475375,
+          "known_input_tokens": 541950,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 541950,
+          "known_output_tokens": 9264,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 9264,
+          "known_call_seconds": 315.70684195985086,
+          "missing_duration_calls": 0
+        }
+      },
+      "tool_prefixes": {
+        "buckets": {
+          "1": {
+            "total": 60,
+            "covered": 60,
+            "correct": 52,
+            "coverage": 1.0,
+            "tool_accuracy": 0.8666666666666667,
+            "selective_accuracy": 0.8666666666666667,
+            "entered": 60,
+            "submitted": 60,
+            "first_successes": 60,
+            "incremental_recovery": 1.0,
+            "execution_errors": 0,
+            "execution_error_rate": 0.0,
+            "statuses": {
+              "Entailment": 18,
+              "NotMentioned": 26,
+              "Contradiction": 16
+            },
+            "known_dollars": 6.690766005,
+            "unpriced_resource_records": 60,
+            "input_tokens": 465102,
+            "output_tokens": 74155,
+            "seconds": 1652.3444046601653,
+            "unobserved_traces": 0
+          },
+          "2": {
+            "total": 60,
+            "covered": 60,
+            "correct": 52,
+            "coverage": 1.0,
+            "tool_accuracy": 0.8666666666666667,
+            "selective_accuracy": 0.8666666666666667,
+            "entered": 0,
+            "submitted": 0,
+            "first_successes": 0,
+            "incremental_recovery": null,
+            "execution_errors": 0,
+            "execution_error_rate": null,
+            "statuses": {
+              "Entailment": 18,
+              "NotMentioned": 26,
+              "Contradiction": 16
+            },
+            "known_dollars": 6.690766005,
+            "unpriced_resource_records": 60,
+            "input_tokens": 465102,
+            "output_tokens": 74155,
+            "seconds": 1652.3444046601653,
+            "unobserved_traces": 0
+          },
+          "3": {
+            "total": 60,
+            "covered": 60,
+            "correct": 52,
+            "coverage": 1.0,
+            "tool_accuracy": 0.8666666666666667,
+            "selective_accuracy": 0.8666666666666667,
+            "entered": 0,
+            "submitted": 0,
+            "first_successes": 0,
+            "incremental_recovery": null,
+            "execution_errors": 0,
+            "execution_error_rate": null,
+            "statuses": {
+              "Entailment": 18,
+              "NotMentioned": 26,
+              "Contradiction": 16
+            },
+            "known_dollars": 6.690766005,
+            "unpriced_resource_records": 60,
+            "input_tokens": 465102,
+            "output_tokens": 74155,
+            "seconds": 1652.3444046601653,
+            "unobserved_traces": 0
+          }
+        },
+        "transitions": {}
+      },
+      "trace_provenance": {
+        "complete_trace": 60
+      }
+    },
+    {
+      "model": "astra",
+      "condition": "TEXT",
+      "planned": 60,
+      "missing_records": 0,
+      "unfinished_records": 0,
+      "resources": {
+        "all": {
+          "calls": 60,
+          "known_dollars": 1.539445545,
+          "missing_dollars_calls": 0,
+          "total_dollars": 1.539445545,
+          "known_input_tokens": 168342,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 168342,
+          "known_output_tokens": 10306,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 10306,
+          "known_call_seconds": 330.56937879580073,
+          "missing_duration_calls": 0
+        },
+        "query": {
+          "calls": 0,
+          "known_dollars": 0,
+          "missing_dollars_calls": 0,
+          "total_dollars": 0,
+          "known_input_tokens": 0,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 0,
+          "known_output_tokens": 0,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 0,
+          "known_call_seconds": 0,
+          "missing_duration_calls": 0
+        },
+        "final": {
+          "calls": 60,
+          "known_dollars": 1.539445545,
+          "missing_dollars_calls": 0,
+          "total_dollars": 1.539445545,
+          "known_input_tokens": 168342,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 168342,
+          "known_output_tokens": 10306,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 10306,
+          "known_call_seconds": 330.56937879580073,
+          "missing_duration_calls": 0
+        }
+      }
+    },
+    {
+      "model": "deepseek",
+      "condition": "DDL",
+      "planned": 60,
+      "missing_records": 0,
+      "unfinished_records": 0,
+      "resources": {
+        "all": {
+          "calls": 120,
+          "known_dollars": 0.24980175198000001,
+          "missing_dollars_calls": 0,
+          "total_dollars": 0.24980175198000001,
+          "known_input_tokens": 941356,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 941356,
+          "known_output_tokens": 184820,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 184820,
+          "known_call_seconds": 1136.437517707469,
+          "missing_duration_calls": 0
+        },
+        "query": {
+          "calls": 60,
+          "known_dollars": 0.19245116484,
+          "missing_dollars_calls": 0,
+          "total_dollars": 0.19245116484,
+          "known_input_tokens": 466365,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 466365,
+          "known_output_tokens": 162450,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 162450,
+          "known_call_seconds": 936.823011749424,
+          "missing_duration_calls": 0
+        },
+        "final": {
+          "calls": 60,
+          "known_dollars": 0.05735058714,
+          "missing_dollars_calls": 0,
+          "total_dollars": 0.05735058714,
+          "known_input_tokens": 474991,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 474991,
+          "known_output_tokens": 22370,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 22370,
+          "known_call_seconds": 199.6145059580449,
+          "missing_duration_calls": 0
+        }
+      },
+      "tool_prefixes": {
+        "buckets": {
+          "1": {
+            "total": 60,
+            "covered": 60,
+            "correct": 54,
+            "coverage": 1.0,
+            "tool_accuracy": 0.9,
+            "selective_accuracy": 0.9,
+            "entered": 60,
+            "submitted": 60,
+            "first_successes": 60,
+            "incremental_recovery": 1.0,
+            "execution_errors": 0,
+            "execution_error_rate": 0.0,
+            "statuses": {
+              "Contradiction": 19,
+              "NotMentioned": 24,
+              "Entailment": 17
+            },
+            "known_dollars": 0.19245116484,
+            "unpriced_resource_records": 60,
+            "input_tokens": 466365,
+            "output_tokens": 162450,
+            "seconds": 940.5609364174306,
+            "unobserved_traces": 0
+          },
+          "2": {
+            "total": 60,
+            "covered": 60,
+            "correct": 54,
+            "coverage": 1.0,
+            "tool_accuracy": 0.9,
+            "selective_accuracy": 0.9,
+            "entered": 0,
+            "submitted": 0,
+            "first_successes": 0,
+            "incremental_recovery": null,
+            "execution_errors": 0,
+            "execution_error_rate": null,
+            "statuses": {
+              "Contradiction": 19,
+              "NotMentioned": 24,
+              "Entailment": 17
+            },
+            "known_dollars": 0.19245116484,
+            "unpriced_resource_records": 60,
+            "input_tokens": 466365,
+            "output_tokens": 162450,
+            "seconds": 940.5609364174306,
+            "unobserved_traces": 0
+          },
+          "3": {
+            "total": 60,
+            "covered": 60,
+            "correct": 54,
+            "coverage": 1.0,
+            "tool_accuracy": 0.9,
+            "selective_accuracy": 0.9,
+            "entered": 0,
+            "submitted": 0,
+            "first_successes": 0,
+            "incremental_recovery": null,
+            "execution_errors": 0,
+            "execution_error_rate": null,
+            "statuses": {
+              "Contradiction": 19,
+              "NotMentioned": 24,
+              "Entailment": 17
+            },
+            "known_dollars": 0.19245116484,
+            "unpriced_resource_records": 60,
+            "input_tokens": 466365,
+            "output_tokens": 162450,
+            "seconds": 940.5609364174306,
+            "unobserved_traces": 0
+          }
+        },
+        "transitions": {}
+      },
+      "trace_provenance": {
+        "complete_trace": 60
+      }
+    },
+    {
+      "model": "deepseek",
+      "condition": "NEOD",
+      "planned": 60,
+      "missing_records": 0,
+      "unfinished_records": 0,
+      "resources": {
+        "all": {
+          "calls": 133,
+          "known_dollars": 0.44947420452,
+          "missing_dollars_calls": 0,
+          "total_dollars": 0.44947420452,
+          "known_input_tokens": 1123949,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 1123949,
+          "known_output_tokens": 403281,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 403281,
+          "known_call_seconds": 2335.8976100869477,
+          "missing_duration_calls": 0
+        },
+        "query": {
+          "calls": 73,
+          "known_dollars": 0.38309272056,
+          "missing_dollars_calls": 0,
+          "total_dollars": 0.38309272056,
+          "known_input_tokens": 602984,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 602984,
+          "known_output_tokens": 373667,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 373667,
+          "known_call_seconds": 2093.8152911262587,
+          "missing_duration_calls": 0
+        },
+        "final": {
+          "calls": 60,
+          "known_dollars": 0.06638148396,
+          "missing_dollars_calls": 0,
+          "total_dollars": 0.06638148396,
+          "known_input_tokens": 520965,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 520965,
+          "known_output_tokens": 29614,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 29614,
+          "known_call_seconds": 242.082318960689,
+          "missing_duration_calls": 0
+        }
+      },
+      "tool_prefixes": {
+        "buckets": {
+          "1": {
+            "total": 60,
+            "covered": 47,
+            "correct": 17,
+            "coverage": 0.7833333333333333,
+            "tool_accuracy": 0.2833333333333333,
+            "selective_accuracy": 0.3617021276595745,
+            "entered": 60,
+            "submitted": 60,
+            "first_successes": 47,
+            "incremental_recovery": 0.7833333333333333,
+            "execution_errors": 13,
+            "execution_error_rate": 0.21666666666666667,
+            "statuses": {
+              "Entailment": 2,
+              "NotMentioned": 45,
+              "solver_timeout": 1,
+              "type_error": 12
+            },
+            "known_dollars": 0.37322792496,
+            "unpriced_resource_records": 60,
+            "input_tokens": 489465,
+            "output_tokens": 365839,
+            "seconds": 2052.323907869635,
+            "unobserved_traces": 0
+          },
+          "2": {
+            "total": 60,
+            "covered": 60,
+            "correct": 24,
+            "coverage": 1.0,
+            "tool_accuracy": 0.4,
+            "selective_accuracy": 0.4,
+            "entered": 13,
+            "submitted": 13,
+            "first_successes": 13,
+            "incremental_recovery": 1.0,
+            "execution_errors": 0,
+            "execution_error_rate": 0.0,
+            "statuses": {
+              "Entailment": 4,
+              "NotMentioned": 54,
+              "Contradiction": 2
+            },
+            "known_dollars": 0.38309272056,
+            "unpriced_resource_records": 73,
+            "input_tokens": 602984,
+            "output_tokens": 373667,
+            "seconds": 2104.1547942426987,
+            "unobserved_traces": 0
+          },
+          "3": {
+            "total": 60,
+            "covered": 60,
+            "correct": 24,
+            "coverage": 1.0,
+            "tool_accuracy": 0.4,
+            "selective_accuracy": 0.4,
+            "entered": 0,
+            "submitted": 0,
+            "first_successes": 0,
+            "incremental_recovery": null,
+            "execution_errors": 0,
+            "execution_error_rate": null,
+            "statuses": {
+              "Entailment": 4,
+              "NotMentioned": 54,
+              "Contradiction": 2
+            },
+            "known_dollars": 0.38309272056,
+            "unpriced_resource_records": 73,
+            "input_tokens": 602984,
+            "output_tokens": 373667,
+            "seconds": 2104.1547942426987,
+            "unobserved_traces": 0
+          }
+        },
+        "transitions": {
+          "solver_timeout->NotMentioned": 1,
+          "type_error->NotMentioned": 8,
+          "type_error->Contradiction": 2,
+          "type_error->Entailment": 2
+        }
+      },
+      "trace_provenance": {
+        "complete_trace": 60
+      }
+    },
+    {
+      "model": "deepseek",
+      "condition": "TEXT",
+      "planned": 60,
+      "missing_records": 0,
+      "unfinished_records": 0,
+      "resources": {
+        "all": {
+          "calls": 60,
+          "known_dollars": 0.0446141223,
+          "missing_dollars_calls": 0,
+          "total_dollars": 0.0446141223,
+          "known_input_tokens": 166785,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 166785,
+          "known_output_tokens": 28099,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 28099,
+          "known_call_seconds": 210.16788199846633,
+          "missing_duration_calls": 0
+        },
+        "query": {
+          "calls": 0,
+          "known_dollars": 0,
+          "missing_dollars_calls": 0,
+          "total_dollars": 0,
+          "known_input_tokens": 0,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 0,
+          "known_output_tokens": 0,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 0,
+          "known_call_seconds": 0,
+          "missing_duration_calls": 0
+        },
+        "final": {
+          "calls": 60,
+          "known_dollars": 0.0446141223,
+          "missing_dollars_calls": 0,
+          "total_dollars": 0.0446141223,
+          "known_input_tokens": 166785,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 166785,
+          "known_output_tokens": 28099,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 28099,
+          "known_call_seconds": 210.16788199846633,
+          "missing_duration_calls": 0
+        }
+      }
+    },
+    {
+      "model": "glm",
+      "condition": "DDL",
+      "planned": 60,
+      "missing_records": 0,
+      "unfinished_records": 0,
+      "resources": {
+        "all": {
+          "calls": 122,
+          "known_dollars": 0.8811131868000001,
+          "missing_dollars_calls": 0,
+          "total_dollars": 0.8811131868000001,
+          "known_input_tokens": 940547,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 940547,
+          "known_output_tokens": 50390,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 50390,
+          "known_call_seconds": 817.4195584880654,
+          "missing_duration_calls": 0
+        },
+        "query": {
+          "calls": 62,
+          "known_dollars": 0.4566988008,
+          "missing_dollars_calls": 0,
+          "total_dollars": 0.4566988008,
+          "known_input_tokens": 465318,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 465318,
+          "known_output_tokens": 30378,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 30378,
+          "known_call_seconds": 417.6768519100733,
+          "missing_duration_calls": 0
+        },
+        "final": {
+          "calls": 60,
+          "known_dollars": 0.424414386,
+          "missing_dollars_calls": 0,
+          "total_dollars": 0.424414386,
+          "known_input_tokens": 475229,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 475229,
+          "known_output_tokens": 20012,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 20012,
+          "known_call_seconds": 399.74270657799207,
+          "missing_duration_calls": 0
+        }
+      },
+      "tool_prefixes": {
+        "buckets": {
+          "1": {
+            "total": 60,
+            "covered": 58,
+            "correct": 52,
+            "coverage": 0.9666666666666667,
+            "tool_accuracy": 0.8666666666666667,
+            "selective_accuracy": 0.896551724137931,
+            "entered": 60,
+            "submitted": 60,
+            "first_successes": 58,
+            "incremental_recovery": 0.9666666666666667,
+            "execution_errors": 2,
+            "execution_error_rate": 0.03333333333333333,
+            "statuses": {
+              "Entailment": 15,
+              "NotMentioned": 24,
+              "Contradiction": 19,
+              "invalid_request": 2
+            },
+            "known_dollars": 0.44860365,
+            "unpriced_resource_records": 60,
+            "input_tokens": 448551,
+            "output_tokens": 29991,
+            "seconds": 414.9519004076719,
+            "unobserved_traces": 0
+          },
+          "2": {
+            "total": 60,
+            "covered": 60,
+            "correct": 53,
+            "coverage": 1.0,
+            "tool_accuracy": 0.8833333333333333,
+            "selective_accuracy": 0.8833333333333333,
+            "entered": 2,
+            "submitted": 2,
+            "first_successes": 2,
+            "incremental_recovery": 1.0,
+            "execution_errors": 0,
+            "execution_error_rate": 0.0,
+            "statuses": {
+              "Entailment": 16,
+              "NotMentioned": 25,
+              "Contradiction": 19
+            },
+            "known_dollars": 0.4566988008,
+            "unpriced_resource_records": 62,
+            "input_tokens": 465318,
+            "output_tokens": 30378,
+            "seconds": 421.0230790327769,
+            "unobserved_traces": 0
+          },
+          "3": {
+            "total": 60,
+            "covered": 60,
+            "correct": 53,
+            "coverage": 1.0,
+            "tool_accuracy": 0.8833333333333333,
+            "selective_accuracy": 0.8833333333333333,
+            "entered": 0,
+            "submitted": 0,
+            "first_successes": 0,
+            "incremental_recovery": null,
+            "execution_errors": 0,
+            "execution_error_rate": null,
+            "statuses": {
+              "Entailment": 16,
+              "NotMentioned": 25,
+              "Contradiction": 19
+            },
+            "known_dollars": 0.4566988008,
+            "unpriced_resource_records": 62,
+            "input_tokens": 465318,
+            "output_tokens": 30378,
+            "seconds": 421.0230790327769,
+            "unobserved_traces": 0
+          }
+        },
+        "transitions": {
+          "invalid_request->Entailment": 1,
+          "invalid_request->NotMentioned": 1
+        }
+      },
+      "trace_provenance": {
+        "complete_trace": 60
+      }
+    },
+    {
+      "model": "glm",
+      "condition": "NEOD",
+      "planned": 60,
+      "missing_records": 0,
+      "unfinished_records": 0,
+      "resources": {
+        "all": {
+          "calls": 124,
+          "known_dollars": 1.2868132860000001,
+          "missing_dollars_calls": 0,
+          "total_dollars": 1.2868132860000001,
+          "known_input_tokens": 1037483,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 1037483,
+          "known_output_tokens": 114374,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 114374,
+          "known_call_seconds": 1729.3618817033712,
+          "missing_duration_calls": 0
+        },
+        "query": {
+          "calls": 64,
+          "known_dollars": 0.5909689368,
+          "missing_dollars_calls": 0,
+          "total_dollars": 0.5909689368,
+          "known_input_tokens": 505620,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 505620,
+          "known_output_tokens": 58245,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 58245,
+          "known_call_seconds": 799.3262376249768,
+          "missing_duration_calls": 0
+        },
+        "final": {
+          "calls": 60,
+          "known_dollars": 0.6958443492,
+          "missing_dollars_calls": 0,
+          "total_dollars": 0.6958443492,
+          "known_input_tokens": 531863,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 531863,
+          "known_output_tokens": 56129,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 56129,
+          "known_call_seconds": 930.0356440783944,
+          "missing_duration_calls": 0
+        }
+      },
+      "tool_prefixes": {
+        "buckets": {
+          "1": {
+            "total": 60,
+            "covered": 56,
+            "correct": 29,
+            "coverage": 0.9333333333333333,
+            "tool_accuracy": 0.48333333333333334,
+            "selective_accuracy": 0.5178571428571429,
+            "entered": 60,
+            "submitted": 60,
+            "first_successes": 56,
+            "incremental_recovery": 0.9333333333333333,
+            "execution_errors": 4,
+            "execution_error_rate": 0.06666666666666667,
+            "statuses": {
+              "NotMentioned": 44,
+              "Contradiction": 7,
+              "Entailment": 5,
+              "invalid_request": 4
+            },
+            "known_dollars": 0.57109635,
+            "unpriced_resource_records": 60,
+            "input_tokens": 470511,
+            "output_tokens": 56762,
+            "seconds": 787.5316151643638,
+            "unobserved_traces": 0
+          },
+          "2": {
+            "total": 60,
+            "covered": 60,
+            "correct": 30,
+            "coverage": 1.0,
+            "tool_accuracy": 0.5,
+            "selective_accuracy": 0.5,
+            "entered": 4,
+            "submitted": 4,
+            "first_successes": 4,
+            "incremental_recovery": 1.0,
+            "execution_errors": 0,
+            "execution_error_rate": 0.0,
+            "statuses": {
+              "NotMentioned": 48,
+              "Contradiction": 7,
+              "Entailment": 5
+            },
+            "known_dollars": 0.5909689368,
+            "unpriced_resource_records": 64,
+            "input_tokens": 505620,
+            "output_tokens": 58245,
+            "seconds": 808.4241961629596,
+            "unobserved_traces": 0
+          },
+          "3": {
+            "total": 60,
+            "covered": 60,
+            "correct": 30,
+            "coverage": 1.0,
+            "tool_accuracy": 0.5,
+            "selective_accuracy": 0.5,
+            "entered": 0,
+            "submitted": 0,
+            "first_successes": 0,
+            "incremental_recovery": null,
+            "execution_errors": 0,
+            "execution_error_rate": null,
+            "statuses": {
+              "NotMentioned": 48,
+              "Contradiction": 7,
+              "Entailment": 5
+            },
+            "known_dollars": 0.5909689368,
+            "unpriced_resource_records": 64,
+            "input_tokens": 505620,
+            "output_tokens": 58245,
+            "seconds": 808.4241961629596,
+            "unobserved_traces": 0
+          }
+        },
+        "transitions": {
+          "invalid_request->NotMentioned": 4
+        }
+      },
+      "trace_provenance": {
+        "complete_trace": 60
+      }
+    },
+    {
+      "model": "glm",
+      "condition": "TEXT",
+      "planned": 60,
+      "missing_records": 0,
+      "unfinished_records": 0,
+      "resources": {
+        "all": {
+          "calls": 60,
+          "known_dollars": 0.1930566924,
+          "missing_dollars_calls": 0,
+          "total_dollars": 0.1930566924,
+          "known_input_tokens": 169011,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 169011,
+          "known_output_tokens": 15068,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 15068,
+          "known_call_seconds": 283.8321046230849,
+          "missing_duration_calls": 0
+        },
+        "query": {
+          "calls": 0,
+          "known_dollars": 0,
+          "missing_dollars_calls": 0,
+          "total_dollars": 0,
+          "known_input_tokens": 0,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 0,
+          "known_output_tokens": 0,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 0,
+          "known_call_seconds": 0,
+          "missing_duration_calls": 0
+        },
+        "final": {
+          "calls": 60,
+          "known_dollars": 0.1930566924,
+          "missing_dollars_calls": 0,
+          "total_dollars": 0.1930566924,
+          "known_input_tokens": 169011,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 169011,
+          "known_output_tokens": 15068,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 15068,
+          "known_call_seconds": 283.8321046230849,
+          "missing_duration_calls": 0
+        }
+      }
+    },
+    {
+      "model": "kimi",
+      "condition": "DDL",
+      "planned": 60,
+      "missing_records": 0,
+      "unfinished_records": 0,
+      "resources": {
+        "all": {
+          "calls": 121,
+          "known_dollars": 2.081535588,
+          "missing_dollars_calls": 0,
+          "total_dollars": 2.081535588,
+          "known_input_tokens": 944857,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 944857,
+          "known_output_tokens": 48518,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 48518,
+          "known_call_seconds": 1625.1044516724069,
+          "missing_duration_calls": 0
+        },
+        "query": {
+          "calls": 61,
+          "known_dollars": 1.084591728,
+          "missing_dollars_calls": 0,
+          "total_dollars": 1.084591728,
+          "known_input_tokens": 461029,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 461029,
+          "known_output_tokens": 33523,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 33523,
+          "known_call_seconds": 1074.8316700037103,
+          "missing_duration_calls": 0
+        },
+        "final": {
+          "calls": 60,
+          "known_dollars": 0.99694386,
+          "missing_dollars_calls": 0,
+          "total_dollars": 0.99694386,
+          "known_input_tokens": 483828,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 483828,
+          "known_output_tokens": 14995,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 14995,
+          "known_call_seconds": 550.2727816686966,
+          "missing_duration_calls": 0
+        }
+      },
+      "tool_prefixes": {
+        "buckets": {
+          "1": {
+            "total": 60,
+            "covered": 59,
+            "correct": 55,
+            "coverage": 0.9833333333333333,
+            "tool_accuracy": 0.9166666666666666,
+            "selective_accuracy": 0.9322033898305084,
+            "entered": 60,
+            "submitted": 60,
+            "first_successes": 59,
+            "incremental_recovery": 0.9833333333333333,
+            "execution_errors": 1,
+            "execution_error_rate": 0.016666666666666666,
+            "statuses": {
+              "Contradiction": 20,
+              "NotMentioned": 22,
+              "Entailment": 17,
+              "arity_error": 1
+            },
+            "known_dollars": 1.078603416,
+            "unpriced_resource_records": 60,
+            "input_tokens": 452688,
+            "output_tokens": 33250,
+            "seconds": 1069.897781882435,
+            "unobserved_traces": 0
+          },
+          "2": {
+            "total": 60,
+            "covered": 60,
+            "correct": 56,
+            "coverage": 1.0,
+            "tool_accuracy": 0.9333333333333333,
+            "selective_accuracy": 0.9333333333333333,
+            "entered": 1,
+            "submitted": 1,
+            "first_successes": 1,
+            "incremental_recovery": 1.0,
+            "execution_errors": 0,
+            "execution_error_rate": 0.0,
+            "statuses": {
+              "Contradiction": 21,
+              "NotMentioned": 22,
+              "Entailment": 17
+            },
+            "known_dollars": 1.084591728,
+            "unpriced_resource_records": 61,
+            "input_tokens": 461029,
+            "output_tokens": 33523,
+            "seconds": 1077.384446673328,
+            "unobserved_traces": 0
+          },
+          "3": {
+            "total": 60,
+            "covered": 60,
+            "correct": 56,
+            "coverage": 1.0,
+            "tool_accuracy": 0.9333333333333333,
+            "selective_accuracy": 0.9333333333333333,
+            "entered": 0,
+            "submitted": 0,
+            "first_successes": 0,
+            "incremental_recovery": null,
+            "execution_errors": 0,
+            "execution_error_rate": null,
+            "statuses": {
+              "Contradiction": 21,
+              "NotMentioned": 22,
+              "Entailment": 17
+            },
+            "known_dollars": 1.084591728,
+            "unpriced_resource_records": 61,
+            "input_tokens": 461029,
+            "output_tokens": 33523,
+            "seconds": 1077.384446673328,
+            "unobserved_traces": 0
+          }
+        },
+        "transitions": {
+          "arity_error->Contradiction": 1
+        }
+      },
+      "trace_provenance": {
+        "complete_trace": 60
+      }
+    },
+    {
+      "model": "kimi",
+      "condition": "NEOD",
+      "planned": 60,
+      "missing_records": 0,
+      "unfinished_records": 0,
+      "resources": {
+        "all": {
+          "calls": 135,
+          "known_dollars": 2.865117024,
+          "missing_dollars_calls": 0,
+          "total_dollars": 2.865117024,
+          "known_input_tokens": 1182847,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 1182847,
+          "known_output_tokens": 105045,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 105045,
+          "known_call_seconds": 3338.2183561308775,
+          "missing_duration_calls": 0
+        },
+        "query": {
+          "calls": 75,
+          "known_dollars": 1.687592808,
+          "missing_dollars_calls": 0,
+          "total_dollars": 1.687592808,
+          "known_input_tokens": 615772,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 615772,
+          "known_output_tokens": 85602,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 85602,
+          "known_call_seconds": 2605.5966628361493,
+          "missing_duration_calls": 0
+        },
+        "final": {
+          "calls": 60,
+          "known_dollars": 1.177524216,
+          "missing_dollars_calls": 0,
+          "total_dollars": 1.177524216,
+          "known_input_tokens": 567075,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 567075,
+          "known_output_tokens": 19443,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 19443,
+          "known_call_seconds": 732.6216932947282,
+          "missing_duration_calls": 0
+        }
+      },
+      "tool_prefixes": {
+        "buckets": {
+          "1": {
+            "total": 60,
+            "covered": 48,
+            "correct": 23,
+            "coverage": 0.8,
+            "tool_accuracy": 0.38333333333333336,
+            "selective_accuracy": 0.4791666666666667,
+            "entered": 60,
+            "submitted": 60,
+            "first_successes": 48,
+            "incremental_recovery": 0.8,
+            "execution_errors": 12,
+            "execution_error_rate": 0.2,
+            "statuses": {
+              "NotMentioned": 42,
+              "Entailment": 6,
+              "invalid_request": 12
+            },
+            "known_dollars": 1.494340452,
+            "unpriced_resource_records": 60,
+            "input_tokens": 473568,
+            "output_tokens": 73003,
+            "seconds": 2297.800853790948,
+            "unobserved_traces": 0
+          },
+          "2": {
+            "total": 60,
+            "covered": 57,
+            "correct": 25,
+            "coverage": 0.95,
+            "tool_accuracy": 0.4166666666666667,
+            "selective_accuracy": 0.43859649122807015,
+            "entered": 12,
+            "submitted": 12,
+            "first_successes": 9,
+            "incremental_recovery": 0.75,
+            "execution_errors": 3,
+            "execution_error_rate": 0.25,
+            "statuses": {
+              "NotMentioned": 50,
+              "Entailment": 6,
+              "invalid_request": 3,
+              "Contradiction": 1
+            },
+            "known_dollars": 1.650540672,
+            "unpriced_resource_records": 72,
+            "input_tokens": 585786,
+            "output_tokens": 82926,
+            "seconds": 2545.8567933759186,
+            "unobserved_traces": 0
+          },
+          "3": {
+            "total": 60,
+            "covered": 60,
+            "correct": 26,
+            "coverage": 1.0,
+            "tool_accuracy": 0.43333333333333335,
+            "selective_accuracy": 0.43333333333333335,
+            "entered": 3,
+            "submitted": 3,
+            "first_successes": 3,
+            "incremental_recovery": 1.0,
+            "execution_errors": 0,
+            "execution_error_rate": 0.0,
+            "statuses": {
+              "NotMentioned": 52,
+              "Entailment": 6,
+              "Contradiction": 2
+            },
+            "known_dollars": 1.687592808,
+            "unpriced_resource_records": 75,
+            "input_tokens": 615772,
+            "output_tokens": 85602,
+            "seconds": 2614.1621065861546,
+            "unobserved_traces": 0
+          }
+        },
+        "transitions": {
+          "invalid_request->NotMentioned": 10,
+          "invalid_request->invalid_request": 3,
+          "invalid_request->Contradiction": 2
+        }
+      },
+      "trace_provenance": {
+        "complete_trace": 60
+      }
+    },
+    {
+      "model": "kimi",
+      "condition": "TEXT",
+      "planned": 60,
+      "missing_records": 0,
+      "unfinished_records": 0,
+      "resources": {
+        "all": {
+          "calls": 60,
+          "known_dollars": 0.511242732,
+          "missing_dollars_calls": 0,
+          "total_dollars": 0.511242732,
+          "known_input_tokens": 175488,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 175488,
+          "known_output_tokens": 21105,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 21105,
+          "known_call_seconds": 742.8552237495314,
+          "missing_duration_calls": 0
+        },
+        "query": {
+          "calls": 0,
+          "known_dollars": 0,
+          "missing_dollars_calls": 0,
+          "total_dollars": 0,
+          "known_input_tokens": 0,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 0,
+          "known_output_tokens": 0,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 0,
+          "known_call_seconds": 0,
+          "missing_duration_calls": 0
+        },
+        "final": {
+          "calls": 60,
+          "known_dollars": 0.511242732,
+          "missing_dollars_calls": 0,
+          "total_dollars": 0.511242732,
+          "known_input_tokens": 175488,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 175488,
+          "known_output_tokens": 21105,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 21105,
+          "known_call_seconds": 742.8552237495314,
+          "missing_duration_calls": 0
+        }
+      }
+    },
+    {
+      "model": "opus",
+      "condition": "DDL",
+      "planned": 60,
+      "missing_records": 0,
+      "unfinished_records": 0,
+      "resources": {
+        "all": {
+          "calls": 120,
+          "known_dollars": 7.3609866,
+          "missing_dollars_calls": 0,
+          "total_dollars": 7.3609866,
+          "known_input_tokens": 1602220,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 1602220,
+          "known_output_tokens": 51323,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 51323,
+          "known_call_seconds": 581.3861784192268,
+          "missing_duration_calls": 0
+        },
+        "query": {
+          "calls": 60,
+          "known_dollars": 3.86331264,
+          "missing_dollars_calls": 0,
+          "total_dollars": 3.86331264,
+          "known_input_tokens": 787824,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 787824,
+          "known_output_tokens": 37552,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 37552,
+          "known_call_seconds": 376.24734783149324,
+          "missing_duration_calls": 0
+        },
+        "final": {
+          "calls": 60,
+          "known_dollars": 3.49767396,
+          "missing_dollars_calls": 0,
+          "total_dollars": 3.49767396,
+          "known_input_tokens": 814396,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 814396,
+          "known_output_tokens": 13771,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 13771,
+          "known_call_seconds": 205.13883058773354,
+          "missing_duration_calls": 0
+        }
+      },
+      "tool_prefixes": {
+        "buckets": {
+          "1": {
+            "total": 60,
+            "covered": 60,
+            "correct": 56,
+            "coverage": 1.0,
+            "tool_accuracy": 0.9333333333333333,
+            "selective_accuracy": 0.9333333333333333,
+            "entered": 60,
+            "submitted": 60,
+            "first_successes": 60,
+            "incremental_recovery": 1.0,
+            "execution_errors": 0,
+            "execution_error_rate": 0.0,
+            "statuses": {
+              "NotMentioned": 22,
+              "Entailment": 17,
+              "Contradiction": 21
+            },
+            "known_dollars": 3.86331264,
+            "unpriced_resource_records": 60,
+            "input_tokens": 787824,
+            "output_tokens": 37552,
+            "seconds": 378.9588555425871,
+            "unobserved_traces": 0
+          },
+          "2": {
+            "total": 60,
+            "covered": 60,
+            "correct": 56,
+            "coverage": 1.0,
+            "tool_accuracy": 0.9333333333333333,
+            "selective_accuracy": 0.9333333333333333,
+            "entered": 0,
+            "submitted": 0,
+            "first_successes": 0,
+            "incremental_recovery": null,
+            "execution_errors": 0,
+            "execution_error_rate": null,
+            "statuses": {
+              "NotMentioned": 22,
+              "Entailment": 17,
+              "Contradiction": 21
+            },
+            "known_dollars": 3.86331264,
+            "unpriced_resource_records": 60,
+            "input_tokens": 787824,
+            "output_tokens": 37552,
+            "seconds": 378.9588555425871,
+            "unobserved_traces": 0
+          },
+          "3": {
+            "total": 60,
+            "covered": 60,
+            "correct": 56,
+            "coverage": 1.0,
+            "tool_accuracy": 0.9333333333333333,
+            "selective_accuracy": 0.9333333333333333,
+            "entered": 0,
+            "submitted": 0,
+            "first_successes": 0,
+            "incremental_recovery": null,
+            "execution_errors": 0,
+            "execution_error_rate": null,
+            "statuses": {
+              "NotMentioned": 22,
+              "Entailment": 17,
+              "Contradiction": 21
+            },
+            "known_dollars": 3.86331264,
+            "unpriced_resource_records": 60,
+            "input_tokens": 787824,
+            "output_tokens": 37552,
+            "seconds": 378.9588555425871,
+            "unobserved_traces": 0
+          }
+        },
+        "transitions": {}
+      },
+      "trace_provenance": {
+        "complete_trace": 60
+      }
+    },
+    {
+      "model": "opus",
+      "condition": "NEOD",
+      "planned": 60,
+      "missing_records": 0,
+      "unfinished_records": 0,
+      "resources": {
+        "all": {
+          "calls": 121,
+          "known_dollars": 8.42972328,
+          "missing_dollars_calls": 0,
+          "total_dollars": 8.42972328,
+          "known_input_tokens": 1686013,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 1686013,
+          "known_output_tokens": 88541,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 88541,
+          "known_call_seconds": 864.0903060880955,
+          "missing_duration_calls": 0
+        },
+        "query": {
+          "calls": 61,
+          "known_dollars": 4.64789556,
+          "missing_dollars_calls": 0,
+          "total_dollars": 4.64789556,
+          "known_input_tokens": 814781,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 814781,
+          "known_output_tokens": 71786,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 71786,
+          "known_call_seconds": 626.2312046722509,
+          "missing_duration_calls": 0
+        },
+        "final": {
+          "calls": 60,
+          "known_dollars": 3.78182772,
+          "missing_dollars_calls": 0,
+          "total_dollars": 3.78182772,
+          "known_input_tokens": 871232,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 871232,
+          "known_output_tokens": 16755,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 16755,
+          "known_call_seconds": 237.85910141584463,
+          "missing_duration_calls": 0
+        }
+      },
+      "tool_prefixes": {
+        "buckets": {
+          "1": {
+            "total": 60,
+            "covered": 59,
+            "correct": 41,
+            "coverage": 0.9833333333333333,
+            "tool_accuracy": 0.6833333333333333,
+            "selective_accuracy": 0.6949152542372882,
+            "entered": 60,
+            "submitted": 60,
+            "first_successes": 59,
+            "incremental_recovery": 0.9833333333333333,
+            "execution_errors": 1,
+            "execution_error_rate": 0.016666666666666666,
+            "statuses": {
+              "NotMentioned": 36,
+              "Entailment": 16,
+              "Contradiction": 7,
+              "solver_timeout": 1
+            },
+            "known_dollars": 4.57730064,
+            "unpriced_resource_records": 60,
+            "input_tokens": 800004,
+            "output_tokens": 71176,
+            "seconds": 630.2257596664131,
+            "unobserved_traces": 0
+          },
+          "2": {
+            "total": 60,
+            "covered": 60,
+            "correct": 42,
+            "coverage": 1.0,
+            "tool_accuracy": 0.7,
+            "selective_accuracy": 0.7,
+            "entered": 1,
+            "submitted": 1,
+            "first_successes": 1,
+            "incremental_recovery": 1.0,
+            "execution_errors": 0,
+            "execution_error_rate": 0.0,
+            "statuses": {
+              "NotMentioned": 36,
+              "Entailment": 17,
+              "Contradiction": 7
+            },
+            "known_dollars": 4.64789556,
+            "unpriced_resource_records": 61,
+            "input_tokens": 814781,
+            "output_tokens": 71786,
+            "seconds": 636.4291949574836,
+            "unobserved_traces": 0
+          },
+          "3": {
+            "total": 60,
+            "covered": 60,
+            "correct": 42,
+            "coverage": 1.0,
+            "tool_accuracy": 0.7,
+            "selective_accuracy": 0.7,
+            "entered": 0,
+            "submitted": 0,
+            "first_successes": 0,
+            "incremental_recovery": null,
+            "execution_errors": 0,
+            "execution_error_rate": null,
+            "statuses": {
+              "NotMentioned": 36,
+              "Entailment": 17,
+              "Contradiction": 7
+            },
+            "known_dollars": 4.64789556,
+            "unpriced_resource_records": 61,
+            "input_tokens": 814781,
+            "output_tokens": 71786,
+            "seconds": 636.4291949574836,
+            "unobserved_traces": 0
+          }
+        },
+        "transitions": {
+          "solver_timeout->Entailment": 1
+        }
+      },
+      "trace_provenance": {
+        "complete_trace": 60
+      }
+    },
+    {
+      "model": "opus",
+      "condition": "TEXT",
+      "planned": 60,
+      "missing_records": 0,
+      "unfinished_records": 0,
+      "resources": {
+        "all": {
+          "calls": 60,
+          "known_dollars": 1.48048164,
+          "missing_dollars_calls": 0,
+          "total_dollars": 1.48048164,
+          "known_input_tokens": 281664,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 281664,
+          "known_output_tokens": 18439,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 18439,
+          "known_call_seconds": 238.161142752273,
+          "missing_duration_calls": 0
+        },
+        "query": {
+          "calls": 0,
+          "known_dollars": 0,
+          "missing_dollars_calls": 0,
+          "total_dollars": 0,
+          "known_input_tokens": 0,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 0,
+          "known_output_tokens": 0,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 0,
+          "known_call_seconds": 0,
+          "missing_duration_calls": 0
+        },
+        "final": {
+          "calls": 60,
+          "known_dollars": 1.48048164,
+          "missing_dollars_calls": 0,
+          "total_dollars": 1.48048164,
+          "known_input_tokens": 281664,
+          "missing_input_tokens_calls": 0,
+          "total_input_tokens": 281664,
+          "known_output_tokens": 18439,
+          "missing_output_tokens_calls": 0,
+          "total_output_tokens": 18439,
+          "known_call_seconds": 238.161142752273,
+          "missing_duration_calls": 0
+        }
+      }
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "model": "astra",
+      "contrast": "DDL-TEXT",
+      "paired_tasks": 60,
+      "scenario_clusters": 15,
+      "accuracy_difference": 0.1,
+      "percentile_95_interval": [
+        0.0,
+        0.2777777777777778
+      ],
+      "bootstrap_samples": 2000,
+      "seed": 20261116,
+      "interpretation": "exploratory; resampling scenarios, not independent repetitions"
+    },
+    {
+      "model": "astra",
+      "contrast": "NEOD-TEXT",
+      "paired_tasks": 60,
+      "scenario_clusters": 15,
+      "accuracy_difference": 0.1,
+      "percentile_95_interval": [
+        0.0,
+        0.2777777777777778
+      ],
+      "bootstrap_samples": 2000,
+      "seed": 20261116,
+      "interpretation": "exploratory; resampling scenarios, not independent repetitions"
+    },
+    {
+      "model": "astra",
+      "contrast": "NEOD-DDL",
+      "paired_tasks": 60,
+      "scenario_clusters": 15,
+      "accuracy_difference": 0.0,
+      "percentile_95_interval": [
+        0.0,
+        0.0
+      ],
+      "bootstrap_samples": 2000,
+      "seed": 20261116,
+      "interpretation": "exploratory; resampling scenarios, not independent repetitions"
+    },
+    {
+      "model": "deepseek",
+      "contrast": "DDL-TEXT",
+      "paired_tasks": 60,
+      "scenario_clusters": 15,
+      "accuracy_difference": 0.13333333333333333,
+      "percentile_95_interval": [
+        0.0,
+        0.3333333333333333
+      ],
+      "bootstrap_samples": 2000,
+      "seed": 20261116,
+      "interpretation": "exploratory; resampling scenarios, not independent repetitions"
+    },
+    {
+      "model": "deepseek",
+      "contrast": "NEOD-TEXT",
+      "paired_tasks": 60,
+      "scenario_clusters": 15,
+      "accuracy_difference": 0.1,
+      "percentile_95_interval": [
+        -0.014492753623188406,
+        0.2631578947368421
+      ],
+      "bootstrap_samples": 2000,
+      "seed": 20261116,
+      "interpretation": "exploratory; resampling scenarios, not independent repetitions"
+    },
+    {
+      "model": "deepseek",
+      "contrast": "NEOD-DDL",
+      "paired_tasks": 60,
+      "scenario_clusters": 15,
+      "accuracy_difference": -0.03333333333333333,
+      "percentile_95_interval": [
+        -0.125,
+        0.03333333333333333
+      ],
+      "bootstrap_samples": 2000,
+      "seed": 20261116,
+      "interpretation": "exploratory; resampling scenarios, not independent repetitions"
+    },
+    {
+      "model": "glm",
+      "contrast": "DDL-TEXT",
+      "paired_tasks": 60,
+      "scenario_clusters": 15,
+      "accuracy_difference": 0.2,
+      "percentile_95_interval": [
+        -0.013888888888888888,
+        0.4666666666666667
+      ],
+      "bootstrap_samples": 2000,
+      "seed": 20261116,
+      "interpretation": "exploratory; resampling scenarios, not independent repetitions"
+    },
+    {
+      "model": "glm",
+      "contrast": "NEOD-TEXT",
+      "paired_tasks": 60,
+      "scenario_clusters": 15,
+      "accuracy_difference": 0.05,
+      "percentile_95_interval": [
+        -0.19696969696969696,
+        0.3508771929824561
+      ],
+      "bootstrap_samples": 2000,
+      "seed": 20261116,
+      "interpretation": "exploratory; resampling scenarios, not independent repetitions"
+    },
+    {
+      "model": "glm",
+      "contrast": "NEOD-DDL",
+      "paired_tasks": 60,
+      "scenario_clusters": 15,
+      "accuracy_difference": -0.15,
+      "percentile_95_interval": [
+        -0.2549019607843137,
+        -0.06666666666666667
+      ],
+      "bootstrap_samples": 2000,
+      "seed": 20261116,
+      "interpretation": "exploratory; resampling scenarios, not independent repetitions"
+    },
+    {
+      "model": "kimi",
+      "contrast": "DDL-TEXT",
+      "paired_tasks": 60,
+      "scenario_clusters": 15,
+      "accuracy_difference": 0.18333333333333332,
+      "percentile_95_interval": [
+        0.03333333333333333,
+        0.3958333333333333
+      ],
+      "bootstrap_samples": 2000,
+      "seed": 20261116,
+      "interpretation": "exploratory; resampling scenarios, not independent repetitions"
+    },
+    {
+      "model": "kimi",
+      "contrast": "NEOD-TEXT",
+      "paired_tasks": 60,
+      "scenario_clusters": 15,
+      "accuracy_difference": 0.15,
+      "percentile_95_interval": [
+        -0.028985507246376812,
+        0.39215686274509803
+      ],
+      "bootstrap_samples": 2000,
+      "seed": 20261116,
+      "interpretation": "exploratory; resampling scenarios, not independent repetitions"
+    },
+    {
+      "model": "kimi",
+      "contrast": "NEOD-DDL",
+      "paired_tasks": 60,
+      "scenario_clusters": 15,
+      "accuracy_difference": -0.03333333333333333,
+      "percentile_95_interval": [
+        -0.09090909090909091,
+        0.03333333333333333
+      ],
+      "bootstrap_samples": 2000,
+      "seed": 20261116,
+      "interpretation": "exploratory; resampling scenarios, not independent repetitions"
+    },
+    {
+      "model": "opus",
+      "contrast": "DDL-TEXT",
+      "paired_tasks": 60,
+      "scenario_clusters": 15,
+      "accuracy_difference": 0.2,
+      "percentile_95_interval": [
+        0.030303030303030304,
+        0.4375
+      ],
+      "bootstrap_samples": 2000,
+      "seed": 20261116,
+      "interpretation": "exploratory; resampling scenarios, not independent repetitions"
+    },
+    {
+      "model": "opus",
+      "contrast": "NEOD-TEXT",
+      "paired_tasks": 60,
+      "scenario_clusters": 15,
+      "accuracy_difference": 0.16666666666666666,
+      "percentile_95_interval": [
+        -0.043478260869565216,
+        0.43137254901960786
+      ],
+      "bootstrap_samples": 2000,
+      "seed": 20261116,
+      "interpretation": "exploratory; resampling scenarios, not independent repetitions"
+    },
+    {
+      "model": "opus",
+      "contrast": "NEOD-DDL",
+      "paired_tasks": 60,
+      "scenario_clusters": 15,
+      "accuracy_difference": -0.03333333333333333,
+      "percentile_95_interval": [
+        -0.1,
+        0.0
+      ],
+      "bootstrap_samples": 2000,
+      "seed": 20261116,
+      "interpretation": "exploratory; resampling scenarios, not independent repetitions"
+    }
+  ],
+  "notes": [
+    "Missing tasks count as unsuccessful; no tool submissions are fabricated.",
+    "Prefix metrics concern tool results, not separately generated final answers.",
+    "Partial-prefix resource measurements may omit unobserved execution; actual call totals are separate."
+  ]
+}
