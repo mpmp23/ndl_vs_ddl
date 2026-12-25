@@ -1,0 +1,904 @@
+{
+  "tasks": 1080,
+  "models": [
+    "astra",
+    "opus",
+    "deepseek",
+    "kimi",
+    "glm",
+    "gemini"
+  ],
+  "pooled_scores": [
+    {
+      "condition": "TEXT",
+      "total": 360,
+      "correct": 290,
+      "accuracy": 0.8055555555555556,
+      "macro_f1": 0.7682387713487455,
+      "tool_correct": null
+    },
+    {
+      "condition": "DDL",
+      "total": 360,
+      "correct": 348,
+      "accuracy": 0.9666666666666667,
+      "macro_f1": 0.9687370600414079,
+      "tool_correct": 333
+    },
+    {
+      "condition": "NEOD",
+      "total": 360,
+      "correct": 333,
+      "accuracy": 0.925,
+      "macro_f1": 0.9282911627077438,
+      "tool_correct": 216
+    }
+  ],
+  "table4": [
+    {
+      "model": "astra",
+      "name": "GPT-6 Astra",
+      "TEXT": 54,
+      "DDL": 60,
+      "NEOD": 60,
+      "DDL-TEXT_pp": 10.0,
+      "NEOD-TEXT_pp": 10.0,
+      "NEOD-DDL_pp": 0.0
+    },
+    {
+      "model": "opus",
+      "name": "Claude Opus 5.5",
+      "TEXT": 47,
+      "DDL": 59,
+      "NEOD": 57,
+      "DDL-TEXT_pp": 20.0,
+      "NEOD-TEXT_pp": 16.666666666666668,
+      "NEOD-DDL_pp": -3.3333333333333335
+    },
+    {
+      "model": "deepseek",
+      "name": "DeepSeek V4.1 Flash 1017",
+      "TEXT": 49,
+      "DDL": 57,
+      "NEOD": 55,
+      "DDL-TEXT_pp": 13.333333333333334,
+      "NEOD-TEXT_pp": 10.0,
+      "NEOD-DDL_pp": -3.3333333333333335
+    },
+    {
+      "model": "kimi",
+      "name": "Kimi K3.1 Pro",
+      "TEXT": 48,
+      "DDL": 59,
+      "NEOD": 57,
+      "DDL-TEXT_pp": 18.333333333333332,
+      "NEOD-TEXT_pp": 15.0,
+      "NEOD-DDL_pp": -3.3333333333333335
+    },
+    {
+      "model": "glm",
+      "name": "GLM 5.3",
+      "TEXT": 44,
+      "DDL": 56,
+      "NEOD": 47,
+      "DDL-TEXT_pp": 20.0,
+      "NEOD-TEXT_pp": 5.0,
+      "NEOD-DDL_pp": -15.0
+    },
+    {
+      "model": "gemini",
+      "name": "Gemini 4 Argon",
+      "TEXT": 48,
+      "DDL": 57,
+      "NEOD": 57,
+      "DDL-TEXT_pp": 15.0,
+      "NEOD-TEXT_pp": 15.0,
+      "NEOD-DDL_pp": 0.0
+    }
+  ],
+  "table5": [
+    {
+      "model": "astra",
+      "name": "GPT-6 Astra",
+      "condition": "DDL",
+      "tasks": 60,
+      "valid_k1": 49,
+      "correct_k1": 47,
+      "coverage_k1": 0.8166666666666667,
+      "tool_accuracy_k1": 0.7833333333333333,
+      "selective_accuracy_k1": 0.9591836734693877,
+      "valid_k2": 60,
+      "correct_k2": 57,
+      "coverage_k2": 1.0,
+      "tool_accuracy_k2": 0.95,
+      "selective_accuracy_k2": 0.95,
+      "valid_k3": 60,
+      "correct_k3": 57,
+      "coverage_k3": 1.0,
+      "tool_accuracy_k3": 0.95,
+      "selective_accuracy_k3": 0.95
+    },
+    {
+      "model": "astra",
+      "name": "GPT-6 Astra",
+      "condition": "NEOD",
+      "tasks": 60,
+      "valid_k1": 60,
+      "correct_k1": 52,
+      "coverage_k1": 1.0,
+      "tool_accuracy_k1": 0.8666666666666667,
+      "selective_accuracy_k1": 0.8666666666666667,
+      "valid_k2": 60,
+      "correct_k2": 52,
+      "coverage_k2": 1.0,
+      "tool_accuracy_k2": 0.8666666666666667,
+      "selective_accuracy_k2": 0.8666666666666667,
+      "valid_k3": 60,
+      "correct_k3": 52,
+      "coverage_k3": 1.0,
+      "tool_accuracy_k3": 0.8666666666666667,
+      "selective_accuracy_k3": 0.8666666666666667
+    },
+    {
+      "model": "opus",
+      "name": "Claude Opus 5.5",
+      "condition": "DDL",
+      "tasks": 60,
+      "valid_k1": 60,
+      "correct_k1": 56,
+      "coverage_k1": 1.0,
+      "tool_accuracy_k1": 0.9333333333333333,
+      "selective_accuracy_k1": 0.9333333333333333,
+      "valid_k2": 60,
+      "correct_k2": 56,
+      "coverage_k2": 1.0,
+      "tool_accuracy_k2": 0.9333333333333333,
+      "selective_accuracy_k2": 0.9333333333333333,
+      "valid_k3": 60,
+      "correct_k3": 56,
+      "coverage_k3": 1.0,
+      "tool_accuracy_k3": 0.9333333333333333,
+      "selective_accuracy_k3": 0.9333333333333333
+    },
+    {
+      "model": "opus",
+      "name": "Claude Opus 5.5",
+      "condition": "NEOD",
+      "tasks": 60,
+      "valid_k1": 59,
+      "correct_k1": 41,
+      "coverage_k1": 0.9833333333333333,
+      "tool_accuracy_k1": 0.6833333333333333,
+      "selective_accuracy_k1": 0.6949152542372882,
+      "valid_k2": 60,
+      "correct_k2": 42,
+      "coverage_k2": 1.0,
+      "tool_accuracy_k2": 0.7,
+      "selective_accuracy_k2": 0.7,
+      "valid_k3": 60,
+      "correct_k3": 42,
+      "coverage_k3": 1.0,
+      "tool_accuracy_k3": 0.7,
+      "selective_accuracy_k3": 0.7
+    },
+    {
+      "model": "deepseek",
+      "name": "DeepSeek V4.1 Flash 1017",
+      "condition": "DDL",
+      "tasks": 60,
+      "valid_k1": 60,
+      "correct_k1": 54,
+      "coverage_k1": 1.0,
+      "tool_accuracy_k1": 0.9,
+      "selective_accuracy_k1": 0.9,
+      "valid_k2": 60,
+      "correct_k2": 54,
+      "coverage_k2": 1.0,
+      "tool_accuracy_k2": 0.9,
+      "selective_accuracy_k2": 0.9,
+      "valid_k3": 60,
+      "correct_k3": 54,
+      "coverage_k3": 1.0,
+      "tool_accuracy_k3": 0.9,
+      "selective_accuracy_k3": 0.9
+    },
+    {
+      "model": "deepseek",
+      "name": "DeepSeek V4.1 Flash 1017",
+      "condition": "NEOD",
+      "tasks": 60,
+      "valid_k1": 47,
+      "correct_k1": 17,
+      "coverage_k1": 0.7833333333333333,
+      "tool_accuracy_k1": 0.2833333333333333,
+      "selective_accuracy_k1": 0.3617021276595745,
+      "valid_k2": 60,
+      "correct_k2": 24,
+      "coverage_k2": 1.0,
+      "tool_accuracy_k2": 0.4,
+      "selective_accuracy_k2": 0.4,
+      "valid_k3": 60,
+      "correct_k3": 24,
+      "coverage_k3": 1.0,
+      "tool_accuracy_k3": 0.4,
+      "selective_accuracy_k3": 0.4
+    },
+    {
+      "model": "kimi",
+      "name": "Kimi K3.1 Pro",
+      "condition": "DDL",
+      "tasks": 60,
+      "valid_k1": 59,
+      "correct_k1": 55,
+      "coverage_k1": 0.9833333333333333,
+      "tool_accuracy_k1": 0.9166666666666666,
+      "selective_accuracy_k1": 0.9322033898305084,
+      "valid_k2": 60,
+      "correct_k2": 56,
+      "coverage_k2": 1.0,
+      "tool_accuracy_k2": 0.9333333333333333,
+      "selective_accuracy_k2": 0.9333333333333333,
+      "valid_k3": 60,
+      "correct_k3": 56,
+      "coverage_k3": 1.0,
+      "tool_accuracy_k3": 0.9333333333333333,
+      "selective_accuracy_k3": 0.9333333333333333
+    },
+    {
+      "model": "kimi",
+      "name": "Kimi K3.1 Pro",
+      "condition": "NEOD",
+      "tasks": 60,
+      "valid_k1": 48,
+      "correct_k1": 23,
+      "coverage_k1": 0.8,
+      "tool_accuracy_k1": 0.38333333333333336,
+      "selective_accuracy_k1": 0.4791666666666667,
+      "valid_k2": 57,
+      "correct_k2": 25,
+      "coverage_k2": 0.95,
+      "tool_accuracy_k2": 0.4166666666666667,
+      "selective_accuracy_k2": 0.43859649122807015,
+      "valid_k3": 60,
+      "correct_k3": 26,
+      "coverage_k3": 1.0,
+      "tool_accuracy_k3": 0.43333333333333335,
+      "selective_accuracy_k3": 0.43333333333333335
+    },
+    {
+      "model": "glm",
+      "name": "GLM 5.3",
+      "condition": "DDL",
+      "tasks": 60,
+      "valid_k1": 58,
+      "correct_k1": 52,
+      "coverage_k1": 0.9666666666666667,
+      "tool_accuracy_k1": 0.8666666666666667,
+      "selective_accuracy_k1": 0.896551724137931,
+      "valid_k2": 60,
+      "correct_k2": 53,
+      "coverage_k2": 1.0,
+      "tool_accuracy_k2": 0.8833333333333333,
+      "selective_accuracy_k2": 0.8833333333333333,
+      "valid_k3": 60,
+      "correct_k3": 53,
+      "coverage_k3": 1.0,
+      "tool_accuracy_k3": 0.8833333333333333,
+      "selective_accuracy_k3": 0.8833333333333333
+    },
+    {
+      "model": "glm",
+      "name": "GLM 5.3",
+      "condition": "NEOD",
+      "tasks": 60,
+      "valid_k1": 56,
+      "correct_k1": 29,
+      "coverage_k1": 0.9333333333333333,
+      "tool_accuracy_k1": 0.48333333333333334,
+      "selective_accuracy_k1": 0.5178571428571429,
+      "valid_k2": 60,
+      "correct_k2": 30,
+      "coverage_k2": 1.0,
+      "tool_accuracy_k2": 0.5,
+      "selective_accuracy_k2": 0.5,
+      "valid_k3": 60,
+      "correct_k3": 30,
+      "coverage_k3": 1.0,
+      "tool_accuracy_k3": 0.5,
+      "selective_accuracy_k3": 0.5
+    },
+    {
+      "model": "gemini",
+      "name": "Gemini 4 Argon",
+      "condition": "DDL",
+      "tasks": 60,
+      "valid_k1": 19,
+      "correct_k1": 18,
+      "coverage_k1": 0.31666666666666665,
+      "tool_accuracy_k1": 0.3,
+      "selective_accuracy_k1": 0.9473684210526315,
+      "valid_k2": 60,
+      "correct_k2": 57,
+      "coverage_k2": 1.0,
+      "tool_accuracy_k2": 0.95,
+      "selective_accuracy_k2": 0.95,
+      "valid_k3": 60,
+      "correct_k3": 57,
+      "coverage_k3": 1.0,
+      "tool_accuracy_k3": 0.95,
+      "selective_accuracy_k3": 0.95
+    },
+    {
+      "model": "gemini",
+      "name": "Gemini 4 Argon",
+      "condition": "NEOD",
+      "tasks": 60,
+      "valid_k1": 18,
+      "correct_k1": 15,
+      "coverage_k1": 0.3,
+      "tool_accuracy_k1": 0.25,
+      "selective_accuracy_k1": 0.8333333333333334,
+      "valid_k2": 60,
+      "correct_k2": 42,
+      "coverage_k2": 1.0,
+      "tool_accuracy_k2": 0.7,
+      "selective_accuracy_k2": 0.7,
+      "valid_k3": 60,
+      "correct_k3": 42,
+      "coverage_k3": 1.0,
+      "tool_accuracy_k3": 0.7,
+      "selective_accuracy_k3": 0.7
+    }
+  ],
+  "table6": [
+    {
+      "condition": "DDL",
+      "tool_correct_final_correct": 328,
+      "tool_correct_final_wrong": 5,
+      "tool_wrong_final_correct": 20,
+      "tool_wrong_final_wrong": 7,
+      "no_label": 0,
+      "harmful_substantive_overrides": 3,
+      "correct_tool_invalid_final": 2
+    },
+    {
+      "condition": "NEOD",
+      "tool_correct_final_correct": 210,
+      "tool_correct_final_wrong": 6,
+      "tool_wrong_final_correct": 123,
+      "tool_wrong_final_wrong": 21,
+      "no_label": 0,
+      "harmful_substantive_overrides": 4,
+      "correct_tool_invalid_final": 2
+    }
+  ],
+  "table7": [
+    {
+      "condition": "TEXT",
+      "assigned": 360,
+      "finished": 360,
+      "invalid_final_outputs": 1,
+      "generation_failures": 1,
+      "token_limit_no_answer": 1,
+      "calls": 360,
+      "known_dollars": 5.2442185257,
+      "missing_dollars_calls": 0,
+      "total_dollars": 5.2442185257,
+      "known_input_tokens": 1129161,
+      "missing_input_tokens_calls": 0,
+      "total_input_tokens": 1129161,
+      "known_output_tokens": 175361,
+      "missing_output_tokens_calls": 0,
+      "total_output_tokens": 175361,
+      "known_call_seconds": 3276.2755817116704,
+      "missing_duration_calls": 0
+    },
+    {
+      "condition": "DDL",
+      "assigned": 360,
+      "finished": 360,
+      "invalid_final_outputs": 2,
+      "generation_failures": 0,
+      "token_limit_no_answer": 0,
+      "calls": 775,
+      "known_dollars": 25.30351070478,
+      "missing_dollars_calls": 0,
+      "total_dollars": 25.30351070478,
+      "known_input_tokens": 6773600,
+      "missing_input_tokens_calls": 0,
+      "total_input_tokens": 6773600,
+      "known_output_tokens": 483095,
+      "missing_output_tokens_calls": 0,
+      "total_output_tokens": 483095,
+      "known_call_seconds": 7757.271561281756,
+      "missing_duration_calls": 0
+    },
+    {
+      "condition": "NEOD",
+      "assigned": 360,
+      "finished": 360,
+      "invalid_final_outputs": 3,
+      "generation_failures": 0,
+      "token_limit_no_answer": 0,
+      "calls": 795,
+      "known_dollars": 34.36899686352,
+      "missing_dollars_calls": 0,
+      "total_dollars": 34.36899686352,
+      "known_input_tokens": 7831066,
+      "missing_input_tokens_calls": 0,
+      "total_input_tokens": 7831066,
+      "known_output_tokens": 1130693,
+      "missing_output_tokens_calls": 0,
+      "total_output_tokens": 1130693,
+      "known_call_seconds": 15636.379681461724,
+      "missing_duration_calls": 0
+    }
+  ],
+  "pooled_tool_prefixes": [
+    {
+      "condition": "DDL",
+      "tasks": 360,
+      "valid_k1": 305,
+      "valid_k2": 360,
+      "valid_k3": 360,
+      "correct_k1": 282,
+      "correct_k2": 333,
+      "correct_k3": 333
+    },
+    {
+      "condition": "NEOD",
+      "tasks": 360,
+      "valid_k1": 288,
+      "valid_k2": 357,
+      "valid_k3": 360,
+      "correct_k1": 177,
+      "correct_k2": 215,
+      "correct_k3": 216
+    }
+  ],
+  "neod_cost_increase_over_ddl": 0.35826989639929585,
+  "errors_by_label": [
+    {
+      "condition": "TEXT",
+      "gold": "Entailment",
+      "total": 126,
+      "Entailment": 125,
+      "Contradiction": 0,
+      "NotMentioned": 0,
+      "Failure": 1
+    },
+    {
+      "condition": "TEXT",
+      "gold": "Contradiction",
+      "total": 126,
+      "Entailment": 0,
+      "Contradiction": 126,
+      "NotMentioned": 0,
+      "Failure": 0
+    },
+    {
+      "condition": "TEXT",
+      "gold": "NotMentioned",
+      "total": 108,
+      "Entailment": 7,
+      "Contradiction": 61,
+      "NotMentioned": 39,
+      "Failure": 1
+    },
+    {
+      "condition": "DDL",
+      "gold": "Entailment",
+      "total": 126,
+      "Entailment": 119,
+      "Contradiction": 0,
+      "NotMentioned": 7,
+      "Failure": 0
+    },
+    {
+      "condition": "DDL",
+      "gold": "Contradiction",
+      "total": 126,
+      "Entailment": 0,
+      "Contradiction": 124,
+      "NotMentioned": 0,
+      "Failure": 2
+    },
+    {
+      "condition": "DDL",
+      "gold": "NotMentioned",
+      "total": 108,
+      "Entailment": 0,
+      "Contradiction": 3,
+      "NotMentioned": 105,
+      "Failure": 0
+    },
+    {
+      "condition": "NEOD",
+      "gold": "Entailment",
+      "total": 126,
+      "Entailment": 111,
+      "Contradiction": 0,
+      "NotMentioned": 15,
+      "Failure": 0
+    },
+    {
+      "condition": "NEOD",
+      "gold": "Contradiction",
+      "total": 126,
+      "Entailment": 0,
+      "Contradiction": 118,
+      "NotMentioned": 5,
+      "Failure": 3
+    },
+    {
+      "condition": "NEOD",
+      "gold": "NotMentioned",
+      "total": 108,
+      "Entailment": 0,
+      "Contradiction": 4,
+      "NotMentioned": 104,
+      "Failure": 0
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "contrast": "DDL-TEXT",
+      "paired_tasks": 360,
+      "scenario_clusters": 15,
+      "difference": 0.16111111111111112,
+      "percentile_95_interval": [
+        0.012077294685990338,
+        0.3627450980392157
+      ],
+      "leave_one_scenario_out": {
+        "S001": 0.1695906432748538,
+        "S002": 0.1574074074074074,
+        "S003": 0.12573099415204678,
+        "S004": 0.18209876543209877,
+        "S005": 0.13742690058479531,
+        "S006": 0.12280701754385964,
+        "S007": 0.18209876543209877,
+        "S008": 0.1695906432748538,
+        "S009": 0.19753086419753085,
+        "S010": 0.17901234567901234,
+        "S011": 0.11988304093567251,
+        "S012": 0.1695906432748538,
+        "S013": 0.1695906432748538,
+        "S014": 0.1695906432748538,
+        "S015": 0.1695906432748538
+      },
+      "leave_one_scenario_out_range": [
+        0.11988304093567251,
+        0.19753086419753085
+      ],
+      "bootstrap_samples": 2000,
+      "seed": 20261116
+    },
+    {
+      "contrast": "NEOD-TEXT",
+      "paired_tasks": 360,
+      "scenario_clusters": 15,
+      "difference": 0.11944444444444445,
+      "percentile_95_interval": [
+        -0.04106280193236715,
+        0.3298611111111111
+      ],
+      "leave_one_scenario_out": {
+        "S001": 0.12573099415204678,
+        "S002": 0.11728395061728394,
+        "S003": 0.08187134502923976,
+        "S004": 0.1388888888888889,
+        "S005": 0.0935672514619883,
+        "S006": 0.07894736842105263,
+        "S007": 0.13580246913580246,
+        "S008": 0.13157894736842105,
+        "S009": 0.16358024691358025,
+        "S010": 0.13580246913580246,
+        "S011": 0.07894736842105263,
+        "S012": 0.12573099415204678,
+        "S013": 0.13157894736842105,
+        "S014": 0.13157894736842105,
+        "S015": 0.12573099415204678
+      },
+      "leave_one_scenario_out_range": [
+        0.07894736842105263,
+        0.16358024691358025
+      ],
+      "bootstrap_samples": 2000,
+      "seed": 20261116
+    },
+    {
+      "contrast": "DDL-NEOD",
+      "paired_tasks": 360,
+      "scenario_clusters": 15,
+      "difference": 0.041666666666666664,
+      "percentile_95_interval": [
+        0.020202020202020204,
+        0.06481481481481481
+      ],
+      "leave_one_scenario_out": {
+        "S001": 0.043859649122807015,
+        "S002": 0.040123456790123455,
+        "S003": 0.043859649122807015,
+        "S004": 0.043209876543209874,
+        "S005": 0.043859649122807015,
+        "S006": 0.043859649122807015,
+        "S007": 0.046296296296296294,
+        "S008": 0.038011695906432746,
+        "S009": 0.033950617283950615,
+        "S010": 0.043209876543209874,
+        "S011": 0.04093567251461988,
+        "S012": 0.043859649122807015,
+        "S013": 0.038011695906432746,
+        "S014": 0.038011695906432746,
+        "S015": 0.043859649122807015
+      },
+      "leave_one_scenario_out_range": [
+        0.033950617283950615,
+        0.046296296296296294
+      ],
+      "bootstrap_samples": 2000,
+      "seed": 20261116
+    }
+  ],
+  "retry_sensitivity": {
+    "rule": "Count each task with an archived initial missing_text_content failure as unsuccessful, retaining the assigned denominator and one observation per task.",
+    "affected_tasks": {
+      "gemini__NEOD__Q012__r1": {
+        "model": "gemini",
+        "condition": "NEOD",
+        "canonical_correct": 0,
+        "archive_paths": [
+          "symbolic_tools/results/recovery_history/20261116T094210Z_fce7262e/gemini__NEOD__Q012__r1.json",
+          "symbolic_tools/results/recovery_history/gemini_completion/prior_campaign/20261116T094210Z_fce7262e/gemini__NEOD__Q012__r1.json"
+        ]
+      },
+      "deepseek__NEOD__Q011__r3": {
+        "model": "deepseek",
+        "condition": "NEOD",
+        "canonical_correct": 1,
+        "archive_paths": [
+          "symbolic_tools/results/recovery_history/20261116T100217Z_026d406d/deepseek__NEOD__Q011__r3.json"
+        ]
+      },
+      "gemini__TEXT__Q003__r3": {
+        "model": "gemini",
+        "condition": "TEXT",
+        "canonical_correct": 0,
+        "archive_paths": [
+          "symbolic_tools/results/recovery_history/20261116T101928Z_a126148b/gemini__TEXT__Q003__r3.json",
+          "symbolic_tools/results/recovery_history/gemini_completion/prior_campaign/20261116T101928Z_a126148b/gemini__TEXT__Q003__r3.json"
+        ]
+      },
+      "gemini__TEXT__Q004__r3": {
+        "model": "gemini",
+        "condition": "TEXT",
+        "canonical_correct": 0,
+        "archive_paths": [
+          "symbolic_tools/results/recovery_history/20261116T103409Z_6c536f66/gemini__TEXT__Q004__r3.json",
+          "symbolic_tools/results/recovery_history/20261116T104059Z_67565d64/gemini__TEXT__Q004__r3.json",
+          "symbolic_tools/results/recovery_history/gemini_completion/20261224T231742349083Z/gemini__TEXT__Q004__r3.json",
+          "symbolic_tools/results/recovery_history/gemini_completion/original/gemini__TEXT__Q004__r3.json",
+          "symbolic_tools/results/recovery_history/gemini_completion/prior_campaign/20261116T103409Z_6c536f66/gemini__TEXT__Q004__r3.json",
+          "symbolic_tools/results/recovery_history/gemini_completion/prior_campaign/20261116T104059Z_67565d64/gemini__TEXT__Q004__r3.json"
+        ]
+      },
+      "gemini__NEOD__Q020__r1": {
+        "model": "gemini",
+        "condition": "NEOD",
+        "canonical_correct": 1,
+        "archive_paths": [
+          "symbolic_tools/results/recovery_history/gemini_completion/original/gemini__NEOD__Q020__r1.json"
+        ]
+      }
+    },
+    "scores": [
+      {
+        "model": "pooled",
+        "condition": "TEXT",
+        "total": 360,
+        "canonical_correct": 290,
+        "sensitivity_correct": 290,
+        "sensitivity_accuracy": 0.8055555555555556,
+        "affected_tasks": 2
+      },
+      {
+        "model": "pooled",
+        "condition": "DDL",
+        "total": 360,
+        "canonical_correct": 348,
+        "sensitivity_correct": 348,
+        "sensitivity_accuracy": 0.9666666666666667,
+        "affected_tasks": 0
+      },
+      {
+        "model": "pooled",
+        "condition": "NEOD",
+        "total": 360,
+        "canonical_correct": 333,
+        "sensitivity_correct": 331,
+        "sensitivity_accuracy": 0.9194444444444444,
+        "affected_tasks": 3
+      },
+      {
+        "model": "astra",
+        "condition": "TEXT",
+        "total": 60,
+        "canonical_correct": 54,
+        "sensitivity_correct": 54,
+        "sensitivity_accuracy": 0.9,
+        "affected_tasks": 0
+      },
+      {
+        "model": "astra",
+        "condition": "DDL",
+        "total": 60,
+        "canonical_correct": 60,
+        "sensitivity_correct": 60,
+        "sensitivity_accuracy": 1.0,
+        "affected_tasks": 0
+      },
+      {
+        "model": "astra",
+        "condition": "NEOD",
+        "total": 60,
+        "canonical_correct": 60,
+        "sensitivity_correct": 60,
+        "sensitivity_accuracy": 1.0,
+        "affected_tasks": 0
+      },
+      {
+        "model": "opus",
+        "condition": "TEXT",
+        "total": 60,
+        "canonical_correct": 47,
+        "sensitivity_correct": 47,
+        "sensitivity_accuracy": 0.7833333333333333,
+        "affected_tasks": 0
+      },
+      {
+        "model": "opus",
+        "condition": "DDL",
+        "total": 60,
+        "canonical_correct": 59,
+        "sensitivity_correct": 59,
+        "sensitivity_accuracy": 0.9833333333333333,
+        "affected_tasks": 0
+      },
+      {
+        "model": "opus",
+        "condition": "NEOD",
+        "total": 60,
+        "canonical_correct": 57,
+        "sensitivity_correct": 57,
+        "sensitivity_accuracy": 0.95,
+        "affected_tasks": 0
+      },
+      {
+        "model": "deepseek",
+        "condition": "TEXT",
+        "total": 60,
+        "canonical_correct": 49,
+        "sensitivity_correct": 49,
+        "sensitivity_accuracy": 0.8166666666666667,
+        "affected_tasks": 0
+      },
+      {
+        "model": "deepseek",
+        "condition": "DDL",
+        "total": 60,
+        "canonical_correct": 57,
+        "sensitivity_correct": 57,
+        "sensitivity_accuracy": 0.95,
+        "affected_tasks": 0
+      },
+      {
+        "model": "deepseek",
+        "condition": "NEOD",
+        "total": 60,
+        "canonical_correct": 55,
+        "sensitivity_correct": 54,
+        "sensitivity_accuracy": 0.9,
+        "affected_tasks": 1
+      },
+      {
+        "model": "kimi",
+        "condition": "TEXT",
+        "total": 60,
+        "canonical_correct": 48,
+        "sensitivity_correct": 48,
+        "sensitivity_accuracy": 0.8,
+        "affected_tasks": 0
+      },
+      {
+        "model": "kimi",
+        "condition": "DDL",
+        "total": 60,
+        "canonical_correct": 59,
+        "sensitivity_correct": 59,
+        "sensitivity_accuracy": 0.9833333333333333,
+        "affected_tasks": 0
+      },
+      {
+        "model": "kimi",
+        "condition": "NEOD",
+        "total": 60,
+        "canonical_correct": 57,
+        "sensitivity_correct": 57,
+        "sensitivity_accuracy": 0.95,
+        "affected_tasks": 0
+      },
+      {
+        "model": "glm",
+        "condition": "TEXT",
+        "total": 60,
+        "canonical_correct": 44,
+        "sensitivity_correct": 44,
+        "sensitivity_accuracy": 0.7333333333333333,
+        "affected_tasks": 0
+      },
+      {
+        "model": "glm",
+        "condition": "DDL",
+        "total": 60,
+        "canonical_correct": 56,
+        "sensitivity_correct": 56,
+        "sensitivity_accuracy": 0.9333333333333333,
+        "affected_tasks": 0
+      },
+      {
+        "model": "glm",
+        "condition": "NEOD",
+        "total": 60,
+        "canonical_correct": 47,
+        "sensitivity_correct": 47,
+        "sensitivity_accuracy": 0.7833333333333333,
+        "affected_tasks": 0
+      },
+      {
+        "model": "gemini",
+        "condition": "TEXT",
+        "total": 60,
+        "canonical_correct": 48,
+        "sensitivity_correct": 48,
+        "sensitivity_accuracy": 0.8,
+        "affected_tasks": 2
+      },
+      {
+        "model": "gemini",
+        "condition": "DDL",
+        "total": 60,
+        "canonical_correct": 57,
+        "sensitivity_correct": 57,
+        "sensitivity_accuracy": 0.95,
+        "affected_tasks": 0
+      },
+      {
+        "model": "gemini",
+        "condition": "NEOD",
+        "total": 60,
+        "canonical_correct": 57,
+        "sensitivity_correct": 56,
+        "sensitivity_accuracy": 0.9333333333333333,
+        "affected_tasks": 2
+      }
+    ]
+  },
+  "original_paper_reproduction": {
+    "status": "passed",
+    "scope": "Original five-model counts, pooled macro-F1, Tables 4-7, pooled bootstrap intervals, leave-one-scenario-out ranges, and missing-text sensitivity match the supplied paper at its reported precision."
+  },
+  "provenance": {
+    "generated_at_utc": "2026-12-25T03:22:43.226003+00:00",
+    "source_paper": "/Users/madeleinepelli/Documents/research/ndl_vs_ddl/symbolic_tools/results/provenance/source_paper.pdf",
+    "source_paper_sha256": "9b022c5886aae8d64ec318c6e8d6dad0fc40bed5c8ed5f42a3cd583c4a6839a8",
+    "analysis_script_sha256": "e76d2343057ccd26f916f966ae44489a2d3528aa70acdcd3baef842b1c444297",
+    "original_inventory_sha256": "2db20703b155c66aa8087029d4a9cf7154fa2ba62423e5e04caf979919dafff8",
+    "record_checksums_sha256": "197d1cbb3ed80721416bd82bdb66833c5cb2c03aca7ea95976e86c8313d3df5d",
+    "canonical_inventory_sha256": "ca8f6c98fd9cd169f2a6d0c657ef154b4ebdfb3b90b6fb2208bee08547bc7f96",
+    "original_record_checksums_sha256": "14b0eb378a7a912020181d1258135ec5072ff5ebd79e7940da0482f476c8d44a",
+    "gemini_record_checksums_sha256": "831bb0ad3d27a32cdd9881a203acc0da07824c54b03dbd952711de138b4d021d",
+    "gold_labels_sha256": "363c100060e0eeff96cead21466b5a4991e741d47a548591350123e68fcf98f4",
+    "scope": "Same analyses as the supplied paper, Sections 6-7 and Tables 4-7; no new statistical tests or semantic relabeling."
+  }
+}

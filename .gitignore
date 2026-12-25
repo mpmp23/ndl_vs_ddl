@@ -41,3 +41,8 @@ outputs/
 # IDE settings
 .vscode/
 .idea/
+
+# Local raw observations, recovery history, and manuscript/provider provenance
+symbolic_tools/results/records/
+symbolic_tools/results/recovery_history/
+symbolic_tools/results/provenance/

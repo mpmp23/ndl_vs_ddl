@@ -1,0 +1,4 @@
+condition,assigned,finished,invalid_final_outputs,generation_failures,token_limit_no_answer,calls,known_dollars,missing_dollars_calls,total_dollars,known_input_tokens,missing_input_tokens_calls,total_input_tokens,known_output_tokens,missing_output_tokens_calls,total_output_tokens,known_call_seconds,missing_duration_calls
+TEXT,360,360,1,1,1,360,5.2442185257,0,5.2442185257,1129161,0,1129161,175361,0,175361,3276.2755817116704,0
+DDL,360,360,2,0,0,775,25.30351070478,0,25.30351070478,6773600,0,6773600,483095,0,483095,7757.271561281756,0
+NEOD,360,360,3,0,0,795,34.36899686352,0,34.36899686352,7831066,0,7831066,1130693,0,1130693,15636.379681461724,0

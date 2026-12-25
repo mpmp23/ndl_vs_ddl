@@ -1,5 +1,5 @@
 {
-  "study_id": "fixed-symbolic-tools-v3",
+  "study_id": "fixed-symbolic-tools-six-model-completed",
   "benchmark": {
     "questions": 20,
     "scenarios": 15,
@@ -10,7 +10,7 @@
       "NotMentioned": 6
     }
   },
-  "task_count": 900,
+  "task_count": 1080,
   "api_execution_enabled": false,
   "release_status": "released",
   "jobs": [
@@ -57,6 +57,15 @@
       "condition": "NEOD",
       "query_id": "Q001",
       "scenario_id": "S001",
+      "repetition": 1
+    },
+    {
+      "run_id": "gemini__DDL__Q011__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q011",
+      "scenario_id": "S008",
       "repetition": 1
     },
     {
@@ -112,6 +121,15 @@
       "query_id": "Q008",
       "scenario_id": "S006",
       "repetition": 1
+    },
+    {
+      "run_id": "gemini__DDL__Q009__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q009",
+      "scenario_id": "S007",
+      "repetition": 3
     },
     {
       "run_id": "astra__DDL__Q020__r2",
@@ -357,6 +375,15 @@
       "repetition": 3
     },
     {
+      "run_id": "gemini__DDL__Q018__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q018",
+      "scenario_id": "S013",
+      "repetition": 3
+    },
+    {
       "run_id": "glm__TEXT__Q003__r2",
       "model_key": "glm",
       "model_id": "z-ai/glm-5.3",
@@ -420,6 +447,15 @@
       "repetition": 3
     },
     {
+      "run_id": "gemini__TEXT__Q001__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q001",
+      "scenario_id": "S001",
+      "repetition": 2
+    },
+    {
       "run_id": "glm__NEOD__Q011__r1",
       "model_key": "glm",
       "model_id": "z-ai/glm-5.3",
@@ -474,6 +510,24 @@
       "repetition": 2
     },
     {
+      "run_id": "gemini__TEXT__Q005__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q005",
+      "scenario_id": "S004",
+      "repetition": 2
+    },
+    {
+      "run_id": "gemini__DDL__Q006__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q006",
+      "scenario_id": "S004",
+      "repetition": 1
+    },
+    {
       "run_id": "deepseek__DDL__Q014__r1",
       "model_key": "deepseek",
       "model_id": "deepseek/deepseek-v4.1-flash-1017",
@@ -481,6 +535,15 @@
       "query_id": "Q014",
       "scenario_id": "S010",
       "repetition": 1
+    },
+    {
+      "run_id": "gemini__NEOD__Q018__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q018",
+      "scenario_id": "S013",
+      "repetition": 3
     },
     {
       "run_id": "deepseek__DDL__Q013__r3",
@@ -498,6 +561,15 @@
       "condition": "TEXT",
       "query_id": "Q014",
       "scenario_id": "S010",
+      "repetition": 3
+    },
+    {
+      "run_id": "gemini__NEOD__Q004__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q004",
+      "scenario_id": "S003",
       "repetition": 3
     },
     {
@@ -681,6 +753,15 @@
       "repetition": 3
     },
     {
+      "run_id": "gemini__TEXT__Q003__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q003",
+      "scenario_id": "S002",
+      "repetition": 1
+    },
+    {
       "run_id": "kimi__NEOD__Q001__r2",
       "model_key": "kimi",
       "model_id": "moonshotai/kimi-k3.1-pro",
@@ -697,6 +778,24 @@
       "query_id": "Q020",
       "scenario_id": "S015",
       "repetition": 1
+    },
+    {
+      "run_id": "gemini__NEOD__Q018__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q018",
+      "scenario_id": "S013",
+      "repetition": 1
+    },
+    {
+      "run_id": "gemini__NEOD__Q001__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q001",
+      "scenario_id": "S001",
+      "repetition": 2
     },
     {
       "run_id": "kimi__NEOD__Q004__r1",
@@ -717,6 +816,15 @@
       "repetition": 3
     },
     {
+      "run_id": "gemini__TEXT__Q016__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q016",
+      "scenario_id": "S011",
+      "repetition": 1
+    },
+    {
       "run_id": "glm__NEOD__Q020__r2",
       "model_key": "glm",
       "model_id": "z-ai/glm-5.3",
@@ -724,6 +832,15 @@
       "query_id": "Q020",
       "scenario_id": "S015",
       "repetition": 2
+    },
+    {
+      "run_id": "gemini__NEOD__Q003__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q003",
+      "scenario_id": "S002",
+      "repetition": 3
     },
     {
       "run_id": "astra__DDL__Q011__r2",
@@ -744,6 +861,15 @@
       "repetition": 2
     },
     {
+      "run_id": "gemini__DDL__Q018__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q018",
+      "scenario_id": "S013",
+      "repetition": 2
+    },
+    {
       "run_id": "astra__TEXT__Q018__r1",
       "model_key": "astra",
       "model_id": "openai/gpt-6-astra",
@@ -753,6 +879,15 @@
       "repetition": 1
     },
     {
+      "run_id": "gemini__DDL__Q008__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q008",
+      "scenario_id": "S006",
+      "repetition": 2
+    },
+    {
       "run_id": "astra__NEOD__Q010__r3",
       "model_key": "astra",
       "model_id": "openai/gpt-6-astra",
@@ -760,6 +895,15 @@
       "query_id": "Q010",
       "scenario_id": "S007",
       "repetition": 3
+    },
+    {
+      "run_id": "gemini__NEOD__Q015__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q015",
+      "scenario_id": "S010",
+      "repetition": 1
     },
     {
       "run_id": "astra__DDL__Q014__r3",
@@ -895,6 +1039,15 @@
       "query_id": "Q019",
       "scenario_id": "S014",
       "repetition": 1
+    },
+    {
+      "run_id": "gemini__TEXT__Q019__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q019",
+      "scenario_id": "S014",
+      "repetition": 2
     },
     {
       "run_id": "astra__NEOD__Q004__r1",
@@ -1149,6 +1302,24 @@
       "repetition": 3
     },
     {
+      "run_id": "gemini__TEXT__Q015__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q015",
+      "scenario_id": "S010",
+      "repetition": 1
+    },
+    {
+      "run_id": "gemini__NEOD__Q012__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q012",
+      "scenario_id": "S009",
+      "repetition": 1
+    },
+    {
       "run_id": "kimi__NEOD__Q003__r1",
       "model_key": "kimi",
       "model_id": "moonshotai/kimi-k3.1-pro",
@@ -1172,6 +1343,15 @@
       "model_id": "openai/gpt-6-astra",
       "condition": "DDL",
       "query_id": "Q012",
+      "scenario_id": "S009",
+      "repetition": 2
+    },
+    {
+      "run_id": "gemini__DDL__Q013__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q013",
       "scenario_id": "S009",
       "repetition": 2
     },
@@ -1275,6 +1455,15 @@
       "repetition": 1
     },
     {
+      "run_id": "gemini__TEXT__Q009__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q009",
+      "scenario_id": "S007",
+      "repetition": 2
+    },
+    {
       "run_id": "kimi__DDL__Q002__r3",
       "model_key": "kimi",
       "model_id": "moonshotai/kimi-k3.1-pro",
@@ -1282,6 +1471,15 @@
       "query_id": "Q002",
       "scenario_id": "S002",
       "repetition": 3
+    },
+    {
+      "run_id": "gemini__DDL__Q012__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q012",
+      "scenario_id": "S009",
+      "repetition": 2
     },
     {
       "run_id": "deepseek__TEXT__Q011__r2",
@@ -1392,6 +1590,15 @@
       "repetition": 1
     },
     {
+      "run_id": "gemini__TEXT__Q014__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q014",
+      "scenario_id": "S010",
+      "repetition": 3
+    },
+    {
       "run_id": "opus__DDL__Q001__r2",
       "model_key": "opus",
       "model_id": "anthropic/claude-opus-5.5",
@@ -1408,6 +1615,24 @@
       "query_id": "Q002",
       "scenario_id": "S002",
       "repetition": 2
+    },
+    {
+      "run_id": "gemini__NEOD__Q005__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q005",
+      "scenario_id": "S004",
+      "repetition": 3
+    },
+    {
+      "run_id": "gemini__DDL__Q009__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q009",
+      "scenario_id": "S007",
+      "repetition": 1
     },
     {
       "run_id": "astra__DDL__Q001__r3",
@@ -1500,6 +1725,15 @@
       "repetition": 3
     },
     {
+      "run_id": "gemini__NEOD__Q014__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q014",
+      "scenario_id": "S010",
+      "repetition": 1
+    },
+    {
       "run_id": "deepseek__DDL__Q007__r1",
       "model_key": "deepseek",
       "model_id": "deepseek/deepseek-v4.1-flash-1017",
@@ -1527,6 +1761,15 @@
       "repetition": 2
     },
     {
+      "run_id": "gemini__TEXT__Q002__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q002",
+      "scenario_id": "S002",
+      "repetition": 1
+    },
+    {
       "run_id": "astra__NEOD__Q020__r2",
       "model_key": "astra",
       "model_id": "openai/gpt-6-astra",
@@ -1542,6 +1785,15 @@
       "condition": "TEXT",
       "query_id": "Q003",
       "scenario_id": "S002",
+      "repetition": 1
+    },
+    {
+      "run_id": "gemini__NEOD__Q001__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q001",
+      "scenario_id": "S001",
       "repetition": 1
     },
     {
@@ -1680,6 +1932,15 @@
       "repetition": 3
     },
     {
+      "run_id": "gemini__DDL__Q012__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q012",
+      "scenario_id": "S009",
+      "repetition": 1
+    },
+    {
       "run_id": "glm__NEOD__Q014__r2",
       "model_key": "glm",
       "model_id": "z-ai/glm-5.3",
@@ -1713,6 +1974,15 @@
       "condition": "DDL",
       "query_id": "Q007",
       "scenario_id": "S005",
+      "repetition": 1
+    },
+    {
+      "run_id": "gemini__DDL__Q019__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q019",
+      "scenario_id": "S014",
       "repetition": 1
     },
     {
@@ -1851,6 +2121,15 @@
       "repetition": 1
     },
     {
+      "run_id": "gemini__DDL__Q015__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q015",
+      "scenario_id": "S010",
+      "repetition": 1
+    },
+    {
       "run_id": "opus__NEOD__Q020__r2",
       "model_key": "opus",
       "model_id": "anthropic/claude-opus-5.5",
@@ -1923,6 +2202,15 @@
       "repetition": 1
     },
     {
+      "run_id": "gemini__NEOD__Q018__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q018",
+      "scenario_id": "S013",
+      "repetition": 2
+    },
+    {
       "run_id": "glm__NEOD__Q006__r3",
       "model_key": "glm",
       "model_id": "z-ai/glm-5.3",
@@ -1941,6 +2229,15 @@
       "repetition": 3
     },
     {
+      "run_id": "gemini__DDL__Q011__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q011",
+      "scenario_id": "S008",
+      "repetition": 2
+    },
+    {
       "run_id": "deepseek__TEXT__Q001__r1",
       "model_key": "deepseek",
       "model_id": "deepseek/deepseek-v4.1-flash-1017",
@@ -1957,6 +2254,15 @@
       "query_id": "Q019",
       "scenario_id": "S014",
       "repetition": 1
+    },
+    {
+      "run_id": "gemini__DDL__Q007__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q007",
+      "scenario_id": "S005",
+      "repetition": 3
     },
     {
       "run_id": "opus__NEOD__Q017__r3",
@@ -1993,6 +2299,15 @@
       "query_id": "Q007",
       "scenario_id": "S005",
       "repetition": 1
+    },
+    {
+      "run_id": "gemini__DDL__Q009__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q009",
+      "scenario_id": "S007",
+      "repetition": 2
     },
     {
       "run_id": "glm__TEXT__Q014__r2",
@@ -2274,6 +2589,15 @@
       "repetition": 3
     },
     {
+      "run_id": "gemini__TEXT__Q018__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q018",
+      "scenario_id": "S013",
+      "repetition": 1
+    },
+    {
       "run_id": "glm__NEOD__Q007__r1",
       "model_key": "glm",
       "model_id": "z-ai/glm-5.3",
@@ -2317,6 +2641,33 @@
       "query_id": "Q020",
       "scenario_id": "S015",
       "repetition": 1
+    },
+    {
+      "run_id": "gemini__NEOD__Q002__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q002",
+      "scenario_id": "S002",
+      "repetition": 1
+    },
+    {
+      "run_id": "gemini__NEOD__Q005__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q005",
+      "scenario_id": "S004",
+      "repetition": 1
+    },
+    {
+      "run_id": "gemini__DDL__Q010__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q010",
+      "scenario_id": "S007",
+      "repetition": 3
     },
     {
       "run_id": "opus__TEXT__Q006__r3",
@@ -2418,6 +2769,15 @@
       "repetition": 1
     },
     {
+      "run_id": "gemini__NEOD__Q017__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q017",
+      "scenario_id": "S012",
+      "repetition": 2
+    },
+    {
       "run_id": "astra__NEOD__Q002__r3",
       "model_key": "astra",
       "model_id": "openai/gpt-6-astra",
@@ -2463,6 +2823,15 @@
       "repetition": 1
     },
     {
+      "run_id": "gemini__NEOD__Q003__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q003",
+      "scenario_id": "S002",
+      "repetition": 1
+    },
+    {
       "run_id": "opus__NEOD__Q014__r2",
       "model_key": "opus",
       "model_id": "anthropic/claude-opus-5.5",
@@ -2481,6 +2850,15 @@
       "repetition": 1
     },
     {
+      "run_id": "gemini__TEXT__Q008__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q008",
+      "scenario_id": "S006",
+      "repetition": 2
+    },
+    {
       "run_id": "glm__NEOD__Q011__r3",
       "model_key": "glm",
       "model_id": "z-ai/glm-5.3",
@@ -2488,6 +2866,15 @@
       "query_id": "Q011",
       "scenario_id": "S008",
       "repetition": 3
+    },
+    {
+      "run_id": "gemini__DDL__Q016__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q016",
+      "scenario_id": "S011",
+      "repetition": 1
     },
     {
       "run_id": "opus__TEXT__Q009__r3",
@@ -2544,6 +2931,15 @@
       "repetition": 3
     },
     {
+      "run_id": "gemini__DDL__Q013__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q013",
+      "scenario_id": "S009",
+      "repetition": 1
+    },
+    {
       "run_id": "glm__NEOD__Q016__r2",
       "model_key": "glm",
       "model_id": "z-ai/glm-5.3",
@@ -2571,6 +2967,15 @@
       "repetition": 2
     },
     {
+      "run_id": "gemini__DDL__Q014__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q014",
+      "scenario_id": "S010",
+      "repetition": 3
+    },
+    {
       "run_id": "astra__TEXT__Q006__r1",
       "model_key": "astra",
       "model_id": "openai/gpt-6-astra",
@@ -2586,6 +2991,15 @@
       "condition": "NEOD",
       "query_id": "Q002",
       "scenario_id": "S002",
+      "repetition": 3
+    },
+    {
+      "run_id": "gemini__NEOD__Q011__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q011",
+      "scenario_id": "S008",
       "repetition": 3
     },
     {
@@ -2686,6 +3100,15 @@
       "query_id": "Q009",
       "scenario_id": "S007",
       "repetition": 3
+    },
+    {
+      "run_id": "gemini__NEOD__Q006__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q006",
+      "scenario_id": "S004",
+      "repetition": 2
     },
     {
       "run_id": "astra__NEOD__Q013__r1",
@@ -2805,6 +3228,15 @@
       "repetition": 3
     },
     {
+      "run_id": "gemini__TEXT__Q017__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q017",
+      "scenario_id": "S012",
+      "repetition": 2
+    },
+    {
       "run_id": "kimi__TEXT__Q017__r3",
       "model_key": "kimi",
       "model_id": "moonshotai/kimi-k3.1-pro",
@@ -2877,6 +3309,15 @@
       "repetition": 3
     },
     {
+      "run_id": "gemini__TEXT__Q003__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q003",
+      "scenario_id": "S002",
+      "repetition": 3
+    },
+    {
       "run_id": "glm__DDL__Q017__r2",
       "model_key": "glm",
       "model_id": "z-ai/glm-5.3",
@@ -2931,6 +3372,15 @@
       "repetition": 3
     },
     {
+      "run_id": "gemini__TEXT__Q004__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q004",
+      "scenario_id": "S003",
+      "repetition": 1
+    },
+    {
       "run_id": "kimi__DDL__Q018__r1",
       "model_key": "kimi",
       "model_id": "moonshotai/kimi-k3.1-pro",
@@ -2967,6 +3417,15 @@
       "repetition": 1
     },
     {
+      "run_id": "gemini__DDL__Q006__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q006",
+      "scenario_id": "S004",
+      "repetition": 3
+    },
+    {
       "run_id": "kimi__TEXT__Q012__r3",
       "model_key": "kimi",
       "model_id": "moonshotai/kimi-k3.1-pro",
@@ -2994,6 +3453,15 @@
       "repetition": 3
     },
     {
+      "run_id": "gemini__DDL__Q020__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q020",
+      "scenario_id": "S015",
+      "repetition": 3
+    },
+    {
       "run_id": "deepseek__NEOD__Q001__r2",
       "model_key": "deepseek",
       "model_id": "deepseek/deepseek-v4.1-flash-1017",
@@ -3010,6 +3478,15 @@
       "query_id": "Q010",
       "scenario_id": "S007",
       "repetition": 2
+    },
+    {
+      "run_id": "gemini__DDL__Q002__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q002",
+      "scenario_id": "S002",
+      "repetition": 1
     },
     {
       "run_id": "glm__DDL__Q002__r1",
@@ -3036,6 +3513,24 @@
       "condition": "DDL",
       "query_id": "Q007",
       "scenario_id": "S005",
+      "repetition": 2
+    },
+    {
+      "run_id": "gemini__NEOD__Q009__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q009",
+      "scenario_id": "S007",
+      "repetition": 1
+    },
+    {
+      "run_id": "gemini__NEOD__Q010__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q010",
+      "scenario_id": "S007",
       "repetition": 2
     },
     {
@@ -3111,6 +3606,15 @@
       "repetition": 3
     },
     {
+      "run_id": "gemini__NEOD__Q010__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q010",
+      "scenario_id": "S007",
+      "repetition": 1
+    },
+    {
       "run_id": "deepseek__NEOD__Q005__r3",
       "model_key": "deepseek",
       "model_id": "deepseek/deepseek-v4.1-flash-1017",
@@ -3125,6 +3629,15 @@
       "model_id": "anthropic/claude-opus-5.5",
       "condition": "NEOD",
       "query_id": "Q006",
+      "scenario_id": "S004",
+      "repetition": 1
+    },
+    {
+      "run_id": "gemini__DDL__Q005__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q005",
       "scenario_id": "S004",
       "repetition": 1
     },
@@ -3165,6 +3678,15 @@
       "repetition": 3
     },
     {
+      "run_id": "gemini__TEXT__Q004__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q004",
+      "scenario_id": "S003",
+      "repetition": 3
+    },
+    {
       "run_id": "kimi__TEXT__Q019__r1",
       "model_key": "kimi",
       "model_id": "moonshotai/kimi-k3.1-pro",
@@ -3199,6 +3721,15 @@
       "query_id": "Q005",
       "scenario_id": "S004",
       "repetition": 1
+    },
+    {
+      "run_id": "gemini__NEOD__Q013__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q013",
+      "scenario_id": "S009",
+      "repetition": 2
     },
     {
       "run_id": "astra__DDL__Q017__r3",
@@ -3507,6 +4038,15 @@
       "repetition": 2
     },
     {
+      "run_id": "gemini__NEOD__Q017__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q017",
+      "scenario_id": "S012",
+      "repetition": 1
+    },
+    {
       "run_id": "deepseek__NEOD__Q003__r2",
       "model_key": "deepseek",
       "model_id": "deepseek/deepseek-v4.1-flash-1017",
@@ -3568,6 +4108,33 @@
       "query_id": "Q015",
       "scenario_id": "S010",
       "repetition": 2
+    },
+    {
+      "run_id": "gemini__DDL__Q017__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q017",
+      "scenario_id": "S012",
+      "repetition": 2
+    },
+    {
+      "run_id": "gemini__NEOD__Q014__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q014",
+      "scenario_id": "S010",
+      "repetition": 3
+    },
+    {
+      "run_id": "gemini__DDL__Q020__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q020",
+      "scenario_id": "S015",
+      "repetition": 1
     },
     {
       "run_id": "astra__NEOD__Q015__r3",
@@ -3813,12 +4380,39 @@
       "repetition": 2
     },
     {
+      "run_id": "gemini__DDL__Q019__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q019",
+      "scenario_id": "S014",
+      "repetition": 3
+    },
+    {
+      "run_id": "gemini__TEXT__Q010__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q010",
+      "scenario_id": "S007",
+      "repetition": 3
+    },
+    {
       "run_id": "glm__TEXT__Q004__r3",
       "model_key": "glm",
       "model_id": "z-ai/glm-5.3",
       "condition": "TEXT",
       "query_id": "Q004",
       "scenario_id": "S003",
+      "repetition": 3
+    },
+    {
+      "run_id": "gemini__DDL__Q016__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q016",
+      "scenario_id": "S011",
       "repetition": 3
     },
     {
@@ -3876,6 +4470,15 @@
       "repetition": 3
     },
     {
+      "run_id": "gemini__TEXT__Q016__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q016",
+      "scenario_id": "S011",
+      "repetition": 3
+    },
+    {
       "run_id": "deepseek__DDL__Q010__r1",
       "model_key": "deepseek",
       "model_id": "deepseek/deepseek-v4.1-flash-1017",
@@ -3901,6 +4504,15 @@
       "query_id": "Q010",
       "scenario_id": "S007",
       "repetition": 2
+    },
+    {
+      "run_id": "gemini__DDL__Q017__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q017",
+      "scenario_id": "S012",
+      "repetition": 1
     },
     {
       "run_id": "opus__NEOD__Q011__r3",
@@ -3966,6 +4578,15 @@
       "repetition": 2
     },
     {
+      "run_id": "gemini__NEOD__Q009__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q009",
+      "scenario_id": "S007",
+      "repetition": 3
+    },
+    {
       "run_id": "astra__DDL__Q008__r2",
       "model_key": "astra",
       "model_id": "openai/gpt-6-astra",
@@ -4018,6 +4639,15 @@
       "query_id": "Q011",
       "scenario_id": "S008",
       "repetition": 3
+    },
+    {
+      "run_id": "gemini__NEOD__Q013__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q013",
+      "scenario_id": "S009",
+      "repetition": 1
     },
     {
       "run_id": "astra__NEOD__Q016__r3",
@@ -4128,6 +4758,15 @@
       "repetition": 1
     },
     {
+      "run_id": "gemini__TEXT__Q018__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q018",
+      "scenario_id": "S013",
+      "repetition": 2
+    },
+    {
       "run_id": "astra__NEOD__Q014__r3",
       "model_key": "astra",
       "model_id": "openai/gpt-6-astra",
@@ -4135,6 +4774,15 @@
       "query_id": "Q014",
       "scenario_id": "S010",
       "repetition": 3
+    },
+    {
+      "run_id": "gemini__NEOD__Q015__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q015",
+      "scenario_id": "S010",
+      "repetition": 2
     },
     {
       "run_id": "kimi__NEOD__Q012__r1",
@@ -4200,6 +4848,15 @@
       "repetition": 2
     },
     {
+      "run_id": "gemini__NEOD__Q014__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q014",
+      "scenario_id": "S010",
+      "repetition": 2
+    },
+    {
       "run_id": "astra__DDL__Q011__r1",
       "model_key": "astra",
       "model_id": "openai/gpt-6-astra",
@@ -4227,6 +4884,15 @@
       "repetition": 1
     },
     {
+      "run_id": "gemini__NEOD__Q008__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q008",
+      "scenario_id": "S006",
+      "repetition": 2
+    },
+    {
       "run_id": "glm__DDL__Q020__r2",
       "model_key": "glm",
       "model_id": "z-ai/glm-5.3",
@@ -4243,6 +4909,15 @@
       "query_id": "Q017",
       "scenario_id": "S012",
       "repetition": 2
+    },
+    {
+      "run_id": "gemini__DDL__Q013__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q013",
+      "scenario_id": "S009",
+      "repetition": 3
     },
     {
       "run_id": "kimi__NEOD__Q007__r3",
@@ -4351,6 +5026,24 @@
       "query_id": "Q004",
       "scenario_id": "S003",
       "repetition": 2
+    },
+    {
+      "run_id": "gemini__TEXT__Q013__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q013",
+      "scenario_id": "S009",
+      "repetition": 1
+    },
+    {
+      "run_id": "gemini__DDL__Q010__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q010",
+      "scenario_id": "S007",
+      "repetition": 1
     },
     {
       "run_id": "kimi__TEXT__Q009__r3",
@@ -4470,12 +5163,39 @@
       "repetition": 3
     },
     {
+      "run_id": "gemini__NEOD__Q020__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q020",
+      "scenario_id": "S015",
+      "repetition": 3
+    },
+    {
       "run_id": "glm__NEOD__Q013__r2",
       "model_key": "glm",
       "model_id": "z-ai/glm-5.3",
       "condition": "NEOD",
       "query_id": "Q013",
       "scenario_id": "S009",
+      "repetition": 2
+    },
+    {
+      "run_id": "gemini__NEOD__Q010__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q010",
+      "scenario_id": "S007",
+      "repetition": 3
+    },
+    {
+      "run_id": "gemini__DDL__Q010__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q010",
+      "scenario_id": "S007",
       "repetition": 2
     },
     {
@@ -4569,6 +5289,15 @@
       "repetition": 3
     },
     {
+      "run_id": "gemini__TEXT__Q007__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q007",
+      "scenario_id": "S005",
+      "repetition": 1
+    },
+    {
       "run_id": "opus__TEXT__Q019__r1",
       "model_key": "opus",
       "model_id": "anthropic/claude-opus-5.5",
@@ -4659,6 +5388,15 @@
       "repetition": 2
     },
     {
+      "run_id": "gemini__TEXT__Q013__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q013",
+      "scenario_id": "S009",
+      "repetition": 2
+    },
+    {
       "run_id": "deepseek__TEXT__Q010__r3",
       "model_key": "deepseek",
       "model_id": "deepseek/deepseek-v4.1-flash-1017",
@@ -4674,6 +5412,15 @@
       "condition": "NEOD",
       "query_id": "Q010",
       "scenario_id": "S007",
+      "repetition": 3
+    },
+    {
+      "run_id": "gemini__TEXT__Q005__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q005",
+      "scenario_id": "S004",
       "repetition": 3
     },
     {
@@ -4785,6 +5532,15 @@
       "repetition": 3
     },
     {
+      "run_id": "gemini__TEXT__Q012__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q012",
+      "scenario_id": "S009",
+      "repetition": 3
+    },
+    {
       "run_id": "kimi__TEXT__Q018__r1",
       "model_key": "kimi",
       "model_id": "moonshotai/kimi-k3.1-pro",
@@ -4809,6 +5565,33 @@
       "condition": "DDL",
       "query_id": "Q009",
       "scenario_id": "S007",
+      "repetition": 3
+    },
+    {
+      "run_id": "gemini__DDL__Q018__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q018",
+      "scenario_id": "S013",
+      "repetition": 1
+    },
+    {
+      "run_id": "gemini__NEOD__Q003__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q003",
+      "scenario_id": "S002",
+      "repetition": 2
+    },
+    {
+      "run_id": "gemini__TEXT__Q006__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q006",
+      "scenario_id": "S004",
       "repetition": 3
     },
     {
@@ -4855,6 +5638,15 @@
       "query_id": "Q015",
       "scenario_id": "S010",
       "repetition": 1
+    },
+    {
+      "run_id": "gemini__TEXT__Q020__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q020",
+      "scenario_id": "S015",
+      "repetition": 2
     },
     {
       "run_id": "opus__TEXT__Q016__r1",
@@ -4938,6 +5730,15 @@
       "repetition": 2
     },
     {
+      "run_id": "gemini__TEXT__Q010__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q010",
+      "scenario_id": "S007",
+      "repetition": 2
+    },
+    {
       "run_id": "kimi__NEOD__Q020__r1",
       "model_key": "kimi",
       "model_id": "moonshotai/kimi-k3.1-pro",
@@ -4974,6 +5775,15 @@
       "repetition": 2
     },
     {
+      "run_id": "gemini__TEXT__Q003__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q003",
+      "scenario_id": "S002",
+      "repetition": 2
+    },
+    {
       "run_id": "astra__TEXT__Q013__r2",
       "model_key": "astra",
       "model_id": "openai/gpt-6-astra",
@@ -4981,6 +5791,24 @@
       "query_id": "Q013",
       "scenario_id": "S009",
       "repetition": 2
+    },
+    {
+      "run_id": "gemini__NEOD__Q011__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q011",
+      "scenario_id": "S008",
+      "repetition": 2
+    },
+    {
+      "run_id": "gemini__TEXT__Q019__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q019",
+      "scenario_id": "S014",
+      "repetition": 1
     },
     {
       "run_id": "astra__DDL__Q015__r1",
@@ -5008,6 +5836,24 @@
       "query_id": "Q001",
       "scenario_id": "S001",
       "repetition": 2
+    },
+    {
+      "run_id": "gemini__TEXT__Q015__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q015",
+      "scenario_id": "S010",
+      "repetition": 2
+    },
+    {
+      "run_id": "gemini__DDL__Q015__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q015",
+      "scenario_id": "S010",
+      "repetition": 3
     },
     {
       "run_id": "glm__TEXT__Q015__r2",
@@ -5055,6 +5901,15 @@
       "repetition": 2
     },
     {
+      "run_id": "gemini__DDL__Q017__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q017",
+      "scenario_id": "S012",
+      "repetition": 3
+    },
+    {
       "run_id": "glm__NEOD__Q004__r2",
       "model_key": "glm",
       "model_id": "z-ai/glm-5.3",
@@ -5080,6 +5935,15 @@
       "query_id": "Q019",
       "scenario_id": "S014",
       "repetition": 3
+    },
+    {
+      "run_id": "gemini__TEXT__Q011__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q011",
+      "scenario_id": "S008",
+      "repetition": 1
     },
     {
       "run_id": "kimi__NEOD__Q001__r1",
@@ -5118,6 +5982,15 @@
       "repetition": 1
     },
     {
+      "run_id": "gemini__DDL__Q001__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q001",
+      "scenario_id": "S001",
+      "repetition": 2
+    },
+    {
       "run_id": "opus__TEXT__Q002__r2",
       "model_key": "opus",
       "model_id": "anthropic/claude-opus-5.5",
@@ -5143,6 +6016,24 @@
       "query_id": "Q003",
       "scenario_id": "S002",
       "repetition": 1
+    },
+    {
+      "run_id": "gemini__TEXT__Q012__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q012",
+      "scenario_id": "S009",
+      "repetition": 1
+    },
+    {
+      "run_id": "gemini__DDL__Q008__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q008",
+      "scenario_id": "S006",
+      "repetition": 3
     },
     {
       "run_id": "opus__TEXT__Q013__r2",
@@ -5197,6 +6088,15 @@
       "query_id": "Q002",
       "scenario_id": "S002",
       "repetition": 2
+    },
+    {
+      "run_id": "gemini__NEOD__Q020__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q020",
+      "scenario_id": "S015",
+      "repetition": 1
     },
     {
       "run_id": "deepseek__NEOD__Q011__r3",
@@ -5460,6 +6360,24 @@
       "repetition": 3
     },
     {
+      "run_id": "gemini__NEOD__Q004__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q004",
+      "scenario_id": "S003",
+      "repetition": 2
+    },
+    {
+      "run_id": "gemini__NEOD__Q006__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q006",
+      "scenario_id": "S004",
+      "repetition": 3
+    },
+    {
       "run_id": "kimi__DDL__Q015__r1",
       "model_key": "kimi",
       "model_id": "moonshotai/kimi-k3.1-pro",
@@ -5494,6 +6412,15 @@
       "query_id": "Q009",
       "scenario_id": "S007",
       "repetition": 2
+    },
+    {
+      "run_id": "gemini__DDL__Q002__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q002",
+      "scenario_id": "S002",
+      "repetition": 3
     },
     {
       "run_id": "kimi__TEXT__Q006__r2",
@@ -5550,11 +6477,38 @@
       "repetition": 3
     },
     {
+      "run_id": "gemini__DDL__Q002__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q002",
+      "scenario_id": "S002",
+      "repetition": 2
+    },
+    {
+      "run_id": "gemini__DDL__Q003__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q003",
+      "scenario_id": "S002",
+      "repetition": 2
+    },
+    {
       "run_id": "glm__NEOD__Q009__r1",
       "model_key": "glm",
       "model_id": "z-ai/glm-5.3",
       "condition": "NEOD",
       "query_id": "Q009",
+      "scenario_id": "S007",
+      "repetition": 1
+    },
+    {
+      "run_id": "gemini__TEXT__Q010__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q010",
       "scenario_id": "S007",
       "repetition": 1
     },
@@ -5586,6 +6540,15 @@
       "repetition": 1
     },
     {
+      "run_id": "gemini__TEXT__Q014__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q014",
+      "scenario_id": "S010",
+      "repetition": 2
+    },
+    {
       "run_id": "astra__NEOD__Q010__r1",
       "model_key": "astra",
       "model_id": "openai/gpt-6-astra",
@@ -5602,6 +6565,33 @@
       "query_id": "Q018",
       "scenario_id": "S013",
       "repetition": 3
+    },
+    {
+      "run_id": "gemini__NEOD__Q006__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q006",
+      "scenario_id": "S004",
+      "repetition": 1
+    },
+    {
+      "run_id": "gemini__NEOD__Q019__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q019",
+      "scenario_id": "S014",
+      "repetition": 2
+    },
+    {
+      "run_id": "gemini__TEXT__Q011__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q011",
+      "scenario_id": "S008",
+      "repetition": 2
     },
     {
       "run_id": "astra__TEXT__Q016__r1",
@@ -5646,6 +6636,15 @@
       "condition": "DDL",
       "query_id": "Q019",
       "scenario_id": "S014",
+      "repetition": 3
+    },
+    {
+      "run_id": "gemini__NEOD__Q007__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q007",
+      "scenario_id": "S005",
       "repetition": 3
     },
     {
@@ -5757,6 +6756,24 @@
       "repetition": 2
     },
     {
+      "run_id": "gemini__TEXT__Q017__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q017",
+      "scenario_id": "S012",
+      "repetition": 1
+    },
+    {
+      "run_id": "gemini__TEXT__Q007__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q007",
+      "scenario_id": "S005",
+      "repetition": 3
+    },
+    {
       "run_id": "astra__DDL__Q016__r3",
       "model_key": "astra",
       "model_id": "openai/gpt-6-astra",
@@ -5854,6 +6871,15 @@
       "query_id": "Q012",
       "scenario_id": "S009",
       "repetition": 1
+    },
+    {
+      "run_id": "gemini__NEOD__Q015__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q015",
+      "scenario_id": "S010",
+      "repetition": 3
     },
     {
       "run_id": "opus__TEXT__Q005__r1",
@@ -5982,6 +7008,15 @@
       "repetition": 1
     },
     {
+      "run_id": "gemini__NEOD__Q004__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q004",
+      "scenario_id": "S003",
+      "repetition": 1
+    },
+    {
       "run_id": "glm__TEXT__Q018__r2",
       "model_key": "glm",
       "model_id": "z-ai/glm-5.3",
@@ -5997,6 +7032,15 @@
       "condition": "TEXT",
       "query_id": "Q001",
       "scenario_id": "S001",
+      "repetition": 1
+    },
+    {
+      "run_id": "gemini__NEOD__Q007__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q007",
+      "scenario_id": "S005",
       "repetition": 1
     },
     {
@@ -6016,6 +7060,15 @@
       "query_id": "Q013",
       "scenario_id": "S009",
       "repetition": 1
+    },
+    {
+      "run_id": "gemini__TEXT__Q007__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q007",
+      "scenario_id": "S005",
+      "repetition": 2
     },
     {
       "run_id": "astra__DDL__Q003__r1",
@@ -6063,6 +7116,24 @@
       "repetition": 3
     },
     {
+      "run_id": "gemini__DDL__Q004__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q004",
+      "scenario_id": "S003",
+      "repetition": 3
+    },
+    {
+      "run_id": "gemini__NEOD__Q002__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q002",
+      "scenario_id": "S002",
+      "repetition": 3
+    },
+    {
       "run_id": "opus__NEOD__Q006__r2",
       "model_key": "opus",
       "model_id": "anthropic/claude-opus-5.5",
@@ -6088,6 +7159,15 @@
       "query_id": "Q005",
       "scenario_id": "S004",
       "repetition": 1
+    },
+    {
+      "run_id": "gemini__DDL__Q007__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q007",
+      "scenario_id": "S005",
+      "repetition": 2
     },
     {
       "run_id": "deepseek__TEXT__Q019__r3",
@@ -6162,6 +7242,24 @@
       "repetition": 3
     },
     {
+      "run_id": "gemini__DDL__Q001__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q001",
+      "scenario_id": "S001",
+      "repetition": 3
+    },
+    {
+      "run_id": "gemini__NEOD__Q005__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q005",
+      "scenario_id": "S004",
+      "repetition": 2
+    },
+    {
       "run_id": "kimi__DDL__Q019__r3",
       "model_key": "kimi",
       "model_id": "moonshotai/kimi-k3.1-pro",
@@ -6234,6 +7332,15 @@
       "repetition": 1
     },
     {
+      "run_id": "gemini__NEOD__Q020__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q020",
+      "scenario_id": "S015",
+      "repetition": 2
+    },
+    {
       "run_id": "opus__TEXT__Q007__r3",
       "model_key": "opus",
       "model_id": "anthropic/claude-opus-5.5",
@@ -6249,6 +7356,24 @@
       "condition": "NEOD",
       "query_id": "Q018",
       "scenario_id": "S013",
+      "repetition": 1
+    },
+    {
+      "run_id": "gemini__DDL__Q015__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q015",
+      "scenario_id": "S010",
+      "repetition": 2
+    },
+    {
+      "run_id": "gemini__DDL__Q003__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q003",
+      "scenario_id": "S002",
       "repetition": 1
     },
     {
@@ -6378,6 +7503,15 @@
       "repetition": 3
     },
     {
+      "run_id": "gemini__DDL__Q005__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q005",
+      "scenario_id": "S004",
+      "repetition": 3
+    },
+    {
       "run_id": "astra__TEXT__Q007__r2",
       "model_key": "astra",
       "model_id": "openai/gpt-6-astra",
@@ -6385,6 +7519,15 @@
       "query_id": "Q007",
       "scenario_id": "S005",
       "repetition": 2
+    },
+    {
+      "run_id": "gemini__TEXT__Q006__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q006",
+      "scenario_id": "S004",
+      "repetition": 1
     },
     {
       "run_id": "opus__NEOD__Q002__r1",
@@ -6432,6 +7575,24 @@
       "repetition": 1
     },
     {
+      "run_id": "gemini__TEXT__Q002__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q002",
+      "scenario_id": "S002",
+      "repetition": 2
+    },
+    {
+      "run_id": "gemini__DDL__Q011__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q011",
+      "scenario_id": "S008",
+      "repetition": 3
+    },
+    {
       "run_id": "kimi__NEOD__Q011__r3",
       "model_key": "kimi",
       "model_id": "moonshotai/kimi-k3.1-pro",
@@ -6466,6 +7627,15 @@
       "query_id": "Q013",
       "scenario_id": "S009",
       "repetition": 3
+    },
+    {
+      "run_id": "gemini__TEXT__Q001__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q001",
+      "scenario_id": "S001",
+      "repetition": 1
     },
     {
       "run_id": "glm__TEXT__Q011__r2",
@@ -6504,6 +7674,15 @@
       "repetition": 1
     },
     {
+      "run_id": "gemini__TEXT__Q015__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q015",
+      "scenario_id": "S010",
+      "repetition": 3
+    },
+    {
       "run_id": "kimi__NEOD__Q019__r3",
       "model_key": "kimi",
       "model_id": "moonshotai/kimi-k3.1-pro",
@@ -6540,6 +7719,15 @@
       "repetition": 1
     },
     {
+      "run_id": "gemini__TEXT__Q001__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q001",
+      "scenario_id": "S001",
+      "repetition": 3
+    },
+    {
       "run_id": "opus__TEXT__Q016__r3",
       "model_key": "opus",
       "model_id": "anthropic/claude-opus-5.5",
@@ -6574,6 +7762,15 @@
       "query_id": "Q008",
       "scenario_id": "S006",
       "repetition": 2
+    },
+    {
+      "run_id": "gemini__DDL__Q001__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q001",
+      "scenario_id": "S001",
+      "repetition": 1
     },
     {
       "run_id": "astra__NEOD__Q010__r2",
@@ -6616,6 +7813,15 @@
       "model_key": "opus",
       "model_id": "anthropic/claude-opus-5.5",
       "condition": "NEOD",
+      "query_id": "Q013",
+      "scenario_id": "S009",
+      "repetition": 3
+    },
+    {
+      "run_id": "gemini__TEXT__Q013__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
       "query_id": "Q013",
       "scenario_id": "S009",
       "repetition": 3
@@ -6682,6 +7888,33 @@
       "query_id": "Q019",
       "scenario_id": "S014",
       "repetition": 2
+    },
+    {
+      "run_id": "gemini__TEXT__Q014__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q014",
+      "scenario_id": "S010",
+      "repetition": 1
+    },
+    {
+      "run_id": "gemini__NEOD__Q016__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q016",
+      "scenario_id": "S011",
+      "repetition": 1
+    },
+    {
+      "run_id": "gemini__DDL__Q012__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q012",
+      "scenario_id": "S009",
+      "repetition": 3
     },
     {
       "run_id": "astra__TEXT__Q020__r3",
@@ -6846,12 +8079,39 @@
       "repetition": 2
     },
     {
+      "run_id": "gemini__NEOD__Q009__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q009",
+      "scenario_id": "S007",
+      "repetition": 2
+    },
+    {
+      "run_id": "gemini__TEXT__Q004__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q004",
+      "scenario_id": "S003",
+      "repetition": 2
+    },
+    {
       "run_id": "astra__DDL__Q017__r2",
       "model_key": "astra",
       "model_id": "openai/gpt-6-astra",
       "condition": "DDL",
       "query_id": "Q017",
       "scenario_id": "S012",
+      "repetition": 2
+    },
+    {
+      "run_id": "gemini__DDL__Q014__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q014",
+      "scenario_id": "S010",
       "repetition": 2
     },
     {
@@ -6873,6 +8133,15 @@
       "repetition": 1
     },
     {
+      "run_id": "gemini__NEOD__Q012__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q012",
+      "scenario_id": "S009",
+      "repetition": 3
+    },
+    {
       "run_id": "opus__DDL__Q013__r2",
       "model_key": "opus",
       "model_id": "anthropic/claude-opus-5.5",
@@ -6880,6 +8149,24 @@
       "query_id": "Q013",
       "scenario_id": "S009",
       "repetition": 2
+    },
+    {
+      "run_id": "gemini__TEXT__Q019__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q019",
+      "scenario_id": "S014",
+      "repetition": 3
+    },
+    {
+      "run_id": "gemini__NEOD__Q019__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q019",
+      "scenario_id": "S014",
+      "repetition": 1
     },
     {
       "run_id": "glm__TEXT__Q016__r2",
@@ -6945,6 +8232,15 @@
       "repetition": 1
     },
     {
+      "run_id": "gemini__NEOD__Q008__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q008",
+      "scenario_id": "S006",
+      "repetition": 3
+    },
+    {
       "run_id": "opus__TEXT__Q010__r1",
       "model_key": "opus",
       "model_id": "anthropic/claude-opus-5.5",
@@ -6952,6 +8248,15 @@
       "query_id": "Q010",
       "scenario_id": "S007",
       "repetition": 1
+    },
+    {
+      "run_id": "gemini__NEOD__Q013__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q013",
+      "scenario_id": "S009",
+      "repetition": 3
     },
     {
       "run_id": "astra__TEXT__Q016__r3",
@@ -6972,6 +8277,15 @@
       "repetition": 2
     },
     {
+      "run_id": "gemini__TEXT__Q002__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q002",
+      "scenario_id": "S002",
+      "repetition": 3
+    },
+    {
       "run_id": "deepseek__NEOD__Q008__r3",
       "model_key": "deepseek",
       "model_id": "deepseek/deepseek-v4.1-flash-1017",
@@ -6988,6 +8302,15 @@
       "query_id": "Q017",
       "scenario_id": "S012",
       "repetition": 3
+    },
+    {
+      "run_id": "gemini__DDL__Q020__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q020",
+      "scenario_id": "S015",
+      "repetition": 2
     },
     {
       "run_id": "glm__TEXT__Q002__r1",
@@ -7080,6 +8403,15 @@
       "repetition": 1
     },
     {
+      "run_id": "gemini__TEXT__Q008__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q008",
+      "scenario_id": "S006",
+      "repetition": 1
+    },
+    {
       "run_id": "astra__TEXT__Q017__r1",
       "model_key": "astra",
       "model_id": "openai/gpt-6-astra",
@@ -7152,6 +8484,15 @@
       "repetition": 3
     },
     {
+      "run_id": "gemini__NEOD__Q016__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q016",
+      "scenario_id": "S011",
+      "repetition": 3
+    },
+    {
       "run_id": "glm__NEOD__Q002__r1",
       "model_key": "glm",
       "model_id": "z-ai/glm-5.3",
@@ -7167,6 +8508,15 @@
       "condition": "DDL",
       "query_id": "Q020",
       "scenario_id": "S015",
+      "repetition": 3
+    },
+    {
+      "run_id": "gemini__NEOD__Q001__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q001",
+      "scenario_id": "S001",
       "repetition": 3
     },
     {
@@ -7192,6 +8542,15 @@
       "model_key": "deepseek",
       "model_id": "deepseek/deepseek-v4.1-flash-1017",
       "condition": "NEOD",
+      "query_id": "Q003",
+      "scenario_id": "S002",
+      "repetition": 3
+    },
+    {
+      "run_id": "gemini__DDL__Q003__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
       "query_id": "Q003",
       "scenario_id": "S002",
       "repetition": 3
@@ -7242,6 +8601,15 @@
       "repetition": 1
     },
     {
+      "run_id": "gemini__DDL__Q005__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q005",
+      "scenario_id": "S004",
+      "repetition": 2
+    },
+    {
       "run_id": "glm__DDL__Q008__r1",
       "model_key": "glm",
       "model_id": "z-ai/glm-5.3",
@@ -7269,6 +8637,24 @@
       "repetition": 1
     },
     {
+      "run_id": "gemini__TEXT__Q011__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q011",
+      "scenario_id": "S008",
+      "repetition": 3
+    },
+    {
+      "run_id": "gemini__NEOD__Q012__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q012",
+      "scenario_id": "S009",
+      "repetition": 2
+    },
+    {
       "run_id": "kimi__TEXT__Q014__r1",
       "model_key": "kimi",
       "model_id": "moonshotai/kimi-k3.1-pro",
@@ -7294,6 +8680,15 @@
       "query_id": "Q019",
       "scenario_id": "S014",
       "repetition": 2
+    },
+    {
+      "run_id": "gemini__NEOD__Q017__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q017",
+      "scenario_id": "S012",
+      "repetition": 3
     },
     {
       "run_id": "glm__TEXT__Q014__r1",
@@ -7422,6 +8817,24 @@
       "repetition": 3
     },
     {
+      "run_id": "gemini__DDL__Q008__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q008",
+      "scenario_id": "S006",
+      "repetition": 1
+    },
+    {
+      "run_id": "gemini__TEXT__Q009__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q009",
+      "scenario_id": "S007",
+      "repetition": 1
+    },
+    {
       "run_id": "glm__NEOD__Q005__r3",
       "model_key": "glm",
       "model_id": "z-ai/glm-5.3",
@@ -7438,6 +8851,15 @@
       "query_id": "Q020",
       "scenario_id": "S015",
       "repetition": 3
+    },
+    {
+      "run_id": "gemini__TEXT__Q016__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q016",
+      "scenario_id": "S011",
+      "repetition": 2
     },
     {
       "run_id": "deepseek__NEOD__Q005__r2",
@@ -7483,6 +8905,15 @@
       "query_id": "Q017",
       "scenario_id": "S012",
       "repetition": 3
+    },
+    {
+      "run_id": "gemini__TEXT__Q005__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q005",
+      "scenario_id": "S004",
+      "repetition": 1
     },
     {
       "run_id": "opus__TEXT__Q011__r1",
@@ -7611,6 +9042,15 @@
       "repetition": 2
     },
     {
+      "run_id": "gemini__TEXT__Q018__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q018",
+      "scenario_id": "S013",
+      "repetition": 3
+    },
+    {
       "run_id": "astra__DDL__Q004__r3",
       "model_key": "astra",
       "model_id": "openai/gpt-6-astra",
@@ -7674,6 +9114,15 @@
       "repetition": 3
     },
     {
+      "run_id": "gemini__NEOD__Q019__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q019",
+      "scenario_id": "S014",
+      "repetition": 3
+    },
+    {
       "run_id": "deepseek__DDL__Q013__r2",
       "model_key": "deepseek",
       "model_id": "deepseek/deepseek-v4.1-flash-1017",
@@ -7699,6 +9148,15 @@
       "query_id": "Q012",
       "scenario_id": "S009",
       "repetition": 1
+    },
+    {
+      "run_id": "gemini__TEXT__Q017__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q017",
+      "scenario_id": "S012",
+      "repetition": 3
     },
     {
       "run_id": "glm__NEOD__Q009__r2",
@@ -7755,6 +9213,15 @@
       "repetition": 2
     },
     {
+      "run_id": "gemini__DDL__Q019__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q019",
+      "scenario_id": "S014",
+      "repetition": 2
+    },
+    {
       "run_id": "opus__DDL__Q003__r3",
       "model_key": "opus",
       "model_id": "anthropic/claude-opus-5.5",
@@ -7782,6 +9249,15 @@
       "repetition": 3
     },
     {
+      "run_id": "gemini__NEOD__Q007__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q007",
+      "scenario_id": "S005",
+      "repetition": 2
+    },
+    {
       "run_id": "kimi__NEOD__Q009__r3",
       "model_key": "kimi",
       "model_id": "moonshotai/kimi-k3.1-pro",
@@ -7807,6 +9283,15 @@
       "query_id": "Q017",
       "scenario_id": "S012",
       "repetition": 1
+    },
+    {
+      "run_id": "gemini__TEXT__Q008__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q008",
+      "scenario_id": "S006",
+      "repetition": 3
     },
     {
       "run_id": "opus__DDL__Q002__r3",
@@ -7845,6 +9330,15 @@
       "repetition": 1
     },
     {
+      "run_id": "gemini__DDL__Q004__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q004",
+      "scenario_id": "S003",
+      "repetition": 1
+    },
+    {
       "run_id": "glm__TEXT__Q008__r2",
       "model_key": "glm",
       "model_id": "z-ai/glm-5.3",
@@ -7852,6 +9346,15 @@
       "query_id": "Q008",
       "scenario_id": "S006",
       "repetition": 2
+    },
+    {
+      "run_id": "gemini__TEXT__Q020__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q020",
+      "scenario_id": "S015",
+      "repetition": 1
     },
     {
       "run_id": "astra__NEOD__Q016__r2",
@@ -7890,12 +9393,39 @@
       "repetition": 1
     },
     {
+      "run_id": "gemini__NEOD__Q002__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q002",
+      "scenario_id": "S002",
+      "repetition": 2
+    },
+    {
+      "run_id": "gemini__NEOD__Q011__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q011",
+      "scenario_id": "S008",
+      "repetition": 1
+    },
+    {
       "run_id": "opus__DDL__Q015__r2",
       "model_key": "opus",
       "model_id": "anthropic/claude-opus-5.5",
       "condition": "DDL",
       "query_id": "Q015",
       "scenario_id": "S010",
+      "repetition": 2
+    },
+    {
+      "run_id": "gemini__TEXT__Q012__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q012",
+      "scenario_id": "S009",
       "repetition": 2
     },
     {
@@ -7926,6 +9456,15 @@
       "repetition": 1
     },
     {
+      "run_id": "gemini__DDL__Q006__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q006",
+      "scenario_id": "S004",
+      "repetition": 2
+    },
+    {
       "run_id": "glm__NEOD__Q017__r3",
       "model_key": "glm",
       "model_id": "z-ai/glm-5.3",
@@ -7941,6 +9480,33 @@
       "condition": "TEXT",
       "query_id": "Q004",
       "scenario_id": "S003",
+      "repetition": 3
+    },
+    {
+      "run_id": "gemini__DDL__Q016__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q016",
+      "scenario_id": "S011",
+      "repetition": 2
+    },
+    {
+      "run_id": "gemini__TEXT__Q006__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q006",
+      "scenario_id": "S004",
+      "repetition": 2
+    },
+    {
+      "run_id": "gemini__TEXT__Q020__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q020",
+      "scenario_id": "S015",
       "repetition": 3
     },
     {
@@ -7989,6 +9555,15 @@
       "repetition": 3
     },
     {
+      "run_id": "gemini__DDL__Q014__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q014",
+      "scenario_id": "S010",
+      "repetition": 1
+    },
+    {
       "run_id": "astra__DDL__Q005__r3",
       "model_key": "astra",
       "model_id": "openai/gpt-6-astra",
@@ -7996,6 +9571,15 @@
       "query_id": "Q005",
       "scenario_id": "S004",
       "repetition": 3
+    },
+    {
+      "run_id": "gemini__NEOD__Q016__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q016",
+      "scenario_id": "S011",
+      "repetition": 2
     },
     {
       "run_id": "kimi__TEXT__Q004__r2",
@@ -8014,6 +9598,15 @@
       "query_id": "Q019",
       "scenario_id": "S014",
       "repetition": 2
+    },
+    {
+      "run_id": "gemini__NEOD__Q008__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "NEOD",
+      "query_id": "Q008",
+      "scenario_id": "S006",
+      "repetition": 1
     },
     {
       "run_id": "glm__NEOD__Q017__r1",
@@ -8059,6 +9652,15 @@
       "query_id": "Q005",
       "scenario_id": "S004",
       "repetition": 2
+    },
+    {
+      "run_id": "gemini__TEXT__Q009__r3",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "TEXT",
+      "query_id": "Q009",
+      "scenario_id": "S007",
+      "repetition": 3
     },
     {
       "run_id": "glm__NEOD__Q006__r2",
@@ -8113,10 +9715,1112 @@
       "query_id": "Q017",
       "scenario_id": "S012",
       "repetition": 1
+    },
+    {
+      "run_id": "gemini__DDL__Q007__r1",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q007",
+      "scenario_id": "S005",
+      "repetition": 1
+    },
+    {
+      "run_id": "gemini__DDL__Q004__r2",
+      "model_key": "gemini",
+      "model_id": "google/gemini-4-argon",
+      "condition": "DDL",
+      "query_id": "Q004",
+      "scenario_id": "S003",
+      "repetition": 2
     }
   ],
   "pilot": false,
   "bundle_sha256": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
-  "analysis_scope": "Five models completed at manuscript cutoff; post-hoc restriction",
-  "source_inventory": "provenance/original_task_inventory.json"
+  "layout_version": "six-model-results-v1",
+  "collection_complete": true,
+  "bundle_sha256_scope": "Legacy original V3 campaign hash; record_bundle_sha256 is authoritative for each observation.",
+  "record_bundle_sha256": {
+    "kimi__NEOD__Q010__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q013__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q017__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q010__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q001__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q002__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q010__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q004__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q014__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q001__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q008__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q020__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q015__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q019__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q014__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q005__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q020__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q012__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q007__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q008__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q008__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q018__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q014__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q001__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q009__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q019__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q016__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q015__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q018__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q003__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q004__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q014__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q011__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q003__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q012__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q013__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q019__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q009__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q003__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q009__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q008__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q004__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q003__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q014__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q013__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q011__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q005__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q018__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q019__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q002__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q019__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q014__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q013__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q014__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q001__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q010__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q004__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q008__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q005__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q017__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q005__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q005__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q016__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q002__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q015__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q020__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q014__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q008__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q005__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q007__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q017__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q004__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q007__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q018__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q001__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q020__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q004__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q004__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q020__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q011__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q012__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q018__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q010__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q014__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q019__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q011__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q002__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q014__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q018__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q007__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q008__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q017__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q018__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q017__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q019__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q006__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q011__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q019__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q004__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q013__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q017__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q013__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q013__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q003__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q007__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q005__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q006__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q003__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q015__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q015__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q009__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q008__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q017__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q002__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q006__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q009__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q019__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q007__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q008__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q013__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q007__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q011__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q006__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q018__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q012__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q017__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q003__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q020__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q012__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q008__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q014__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q008__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q006__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q002__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q001__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q008__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q013__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q007__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q008__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q003__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q002__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q011__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q010__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q004__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q005__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q004__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q003__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q013__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q002__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q008__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q001__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q016__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q001__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q001__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q002__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q001__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q003__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q010__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q013__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q007__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q018__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q011__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q007__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q010__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q003__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q007__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q015__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q007__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q020__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q003__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q005__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q002__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q013__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q012__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q019__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q004__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q005__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q005__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q007__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q004__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q010__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q002__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q008__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q010__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q020__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q014__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q020__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q015__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q007__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q016__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q012__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q012__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q015__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q019__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q018__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q002__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q018__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q005__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q002__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q020__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q004__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q013__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q013__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q010__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q020__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q002__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q014__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q005__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q020__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q003__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q015__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q004__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q006__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q010__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q001__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q019__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q017__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q003__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q013__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q007__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q014__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q003__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q013__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q020__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q010__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q008__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q012__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q010__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q004__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q020__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q002__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q016__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q007__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q005__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q020__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q014__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q019__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q013__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q005__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q008__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q017__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q006__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q002__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q006__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q001__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q010__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q016__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q006__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q014__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q004__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q005__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q007__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q007__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q007__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q006__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q020__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q006__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q014__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q001__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q013__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q019__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q013__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q002__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q019__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q003__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q009__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q014__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q002__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q005__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q014__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q004__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q019__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q014__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q018__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q011__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q009__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q003__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q008__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q015__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q018__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q015__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q016__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q001__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q016__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q006__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q002__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q011__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q020__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q008__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q001__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q011__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q008__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q013__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q019__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q005__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q014__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q009__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q013__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q011__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q015__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q018__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q016__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q004__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q007__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q016__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q003__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q009__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q015__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q001__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q015__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q017__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q006__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q012__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q012__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q002__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q019__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q012__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q014__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q017__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q020__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q008__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q016__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q017__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q001__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q018__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q016__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q011__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q006__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q012__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q016__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q002__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q001__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q010__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q002__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q012__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q007__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q016__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q001__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q005__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q009__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q003__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q016__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q003__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q007__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q005__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q006__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q013__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q001__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q012__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q008__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q019__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q004__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q007__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q005__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q017__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q013__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q017__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q006__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q018__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q007__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q006__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q017__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q005__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q012__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q011__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q001__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q009__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q011__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q017__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q007__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q019__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q012__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q003__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q001__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q009__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q009__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q006__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q014__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q017__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q008__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q013__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q004__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q008__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q018__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q013__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q016__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q003__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q013__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q003__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q006__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q016__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q002__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q020__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q009__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q015__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q015__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q019__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q011__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q006__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q006__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q015__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q014__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q011__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q001__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q010__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q002__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q019__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q009__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q003__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q015__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q002__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q006__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q015__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q001__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q007__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q008__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q015__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q005__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q009__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q015__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q011__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q001__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q004__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q002__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q011__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q014__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q011__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q002__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q020__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q010__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q020__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q010__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q011__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q009__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q002__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q005__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q020__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q005__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q015__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q008__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q009__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q007__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q009__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q003__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q011__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q016__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q015__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q010__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q007__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q006__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q007__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q005__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q017__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q002__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q005__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q009__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q017__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q014__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q012__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q015__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q004__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q013__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q014__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q014__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q001__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q011__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q011__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q006__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q020__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q017__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q007__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q006__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q018__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q020__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q018__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q016__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q002__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q009__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q006__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q011__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q008__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q004__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q009__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q012__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q016__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q008__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q005__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q015__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q010__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q019__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q011__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q005__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q001__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q018__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q004__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q013__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q017__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q012__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q011__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q010__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q006__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q007__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q009__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q014__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q015__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q003__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q019__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q007__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q006__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q016__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q007__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q012__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q012__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q011__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q009__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q017__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q010__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q010__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q020__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q003__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q019__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q004__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q016__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q007__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q008__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q010__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q020__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q005__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q003__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q020__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q018__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q013__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q009__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q011__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q020__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q004__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q005__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q015__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q016__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q009__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q018__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q006__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q002__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q010__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q010__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q011__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q006__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q020__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q017__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q004__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q010__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q013__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q015__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q001__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q001__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q015__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q003__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q013__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q017__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q020__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q004__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q005__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q019__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q001__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q012__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q003__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q003__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q002__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q018__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q003__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q013__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q004__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q019__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q015__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q004__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q002__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q011__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q004__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q010__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q012__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q017__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q009__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q015__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q016__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q018__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q009__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q001__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q012__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q011__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q007__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q015__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q020__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q010__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q005__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q001__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q015__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q019__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q018__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q006__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q010__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q019__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q008__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q016__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q016__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q015__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q015__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q006__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q015__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q009__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q006__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q008__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q001__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q012__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q004__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q012__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q009__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q012__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q018__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q020__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q010__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q018__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q016__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q018__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q002__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q006__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q019__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q012__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q010__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q007__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q001__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q019__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q016__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q012__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q013__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q012__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q013__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q012__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q015__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q016__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q019__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q017__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q011__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q009__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q018__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q011__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q007__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q007__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q004__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q012__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q005__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q009__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q008__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q015__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q004__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q012__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q017__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q018__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q016__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q012__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q013__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q004__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q002__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q019__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q018__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q001__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q011__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q013__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q003__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q012__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q013__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q008__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q016__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q006__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q015__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q005__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q019__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q014__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q012__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q001__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q010__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q006__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q014__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q001__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q019__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q017__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q020__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q018__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q006__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q018__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q004__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q014__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q007__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q018__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q018__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q002__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q016__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q009__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q012__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q017__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q016__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q005__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q006__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q014__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q010__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q003__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q010__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q020__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q007__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q002__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q018__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q017__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q016__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q003__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q011__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q005__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q002__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q013__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q011__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q003__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q008__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q001__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q019__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q008__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q017__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q008__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q016__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q018__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q020__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q008__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q010__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q010__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q007__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q007__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q013__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q018__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q020__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q009__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q010__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q009__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q016__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q019__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q020__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q020__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q001__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q012__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q011__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q020__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q003__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q015__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q014__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q010__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q014__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q014__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q009__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q004__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q014__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q008__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q002__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q018__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q017__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q007__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q005__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q013__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q016__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q010__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q013__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q007__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q006__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q015__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q016__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q010__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q016__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q008__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q008__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q017__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q002__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q018__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q014__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q009__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q001__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q010__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q013__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q010__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q011__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q016__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q017__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q018__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q019__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q004__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q006__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q009__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q017__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q018__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q002__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q020__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q015__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q016__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q003__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q015__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q002__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q017__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q001__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q012__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q008__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q013__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q008__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q014__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q002__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q019__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q014__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q014__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q014__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q014__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q001__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q003__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q005__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q003__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q012__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q004__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q003__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q015__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q002__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q007__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q005__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q020__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q005__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q020__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q017__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q018__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q017__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q011__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q011__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q001__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q019__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q010__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q008__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q003__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q018__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q006__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q009__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q004__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q011__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q017__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q014__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q004__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q011__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q001__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q001__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q012__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q016__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q019__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q013__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q012__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q012__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q009__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q004__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q020__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q018__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q005__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q009__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q003__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q006__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q006__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q009__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__TEXT__Q019__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q017__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q002__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q006__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q003__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q020__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q008__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__NEOD__Q016__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q014__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__TEXT__Q019__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q009__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q015__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__NEOD__Q008__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__DDL__Q012__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q011__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q017__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q004__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q019__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "opus__DDL__Q004__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__TEXT__Q013__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q016__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q017__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__DDL__Q005__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q004__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__NEOD__Q019__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q017__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__TEXT__Q009__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q003__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q016__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q005__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q006__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "astra__TEXT__Q009__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__DDL__Q020__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "glm__NEOD__Q005__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "deepseek__NEOD__Q011__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "kimi__DDL__Q017__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q001__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q001__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q001__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q002__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q002__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q002__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q003__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q003__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q003__r3": "29a777a3c410be59635813bb6847a25cba703fe5f027ebccc259b808dbdbef95",
+    "gemini__DDL__Q004__r1": "29a777a3c410be59635813bb6847a25cba703fe5f027ebccc259b808dbdbef95",
+    "gemini__DDL__Q004__r2": "29a777a3c410be59635813bb6847a25cba703fe5f027ebccc259b808dbdbef95",
+    "gemini__DDL__Q004__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q005__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q005__r2": "29a777a3c410be59635813bb6847a25cba703fe5f027ebccc259b808dbdbef95",
+    "gemini__DDL__Q005__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q006__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q006__r2": "29a777a3c410be59635813bb6847a25cba703fe5f027ebccc259b808dbdbef95",
+    "gemini__DDL__Q006__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q007__r1": "29a777a3c410be59635813bb6847a25cba703fe5f027ebccc259b808dbdbef95",
+    "gemini__DDL__Q007__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q007__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q008__r1": "29a777a3c410be59635813bb6847a25cba703fe5f027ebccc259b808dbdbef95",
+    "gemini__DDL__Q008__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q008__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q009__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q009__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q009__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q010__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q010__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q010__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q011__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q011__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q011__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q012__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q012__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q012__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q013__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q013__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q013__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q014__r1": "29a777a3c410be59635813bb6847a25cba703fe5f027ebccc259b808dbdbef95",
+    "gemini__DDL__Q014__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q014__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q015__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q015__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q015__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q016__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q016__r2": "29a777a3c410be59635813bb6847a25cba703fe5f027ebccc259b808dbdbef95",
+    "gemini__DDL__Q016__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q017__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q017__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q017__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q018__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q018__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q018__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q019__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q019__r2": "29a777a3c410be59635813bb6847a25cba703fe5f027ebccc259b808dbdbef95",
+    "gemini__DDL__Q019__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q020__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q020__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__DDL__Q020__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q001__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q001__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q001__r3": "29a777a3c410be59635813bb6847a25cba703fe5f027ebccc259b808dbdbef95",
+    "gemini__NEOD__Q002__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q002__r2": "29a777a3c410be59635813bb6847a25cba703fe5f027ebccc259b808dbdbef95",
+    "gemini__NEOD__Q002__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q003__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q003__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q003__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q004__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q004__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q004__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q005__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q005__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q005__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q006__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q006__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q006__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q007__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q007__r2": "29a777a3c410be59635813bb6847a25cba703fe5f027ebccc259b808dbdbef95",
+    "gemini__NEOD__Q007__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q008__r1": "29a777a3c410be59635813bb6847a25cba703fe5f027ebccc259b808dbdbef95",
+    "gemini__NEOD__Q008__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q008__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q009__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q009__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q009__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q010__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q010__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q010__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q011__r1": "29a777a3c410be59635813bb6847a25cba703fe5f027ebccc259b808dbdbef95",
+    "gemini__NEOD__Q011__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q011__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q012__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q012__r2": "29a777a3c410be59635813bb6847a25cba703fe5f027ebccc259b808dbdbef95",
+    "gemini__NEOD__Q012__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q013__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q013__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q013__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q014__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q014__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q014__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q015__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q015__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q015__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q016__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q016__r2": "29a777a3c410be59635813bb6847a25cba703fe5f027ebccc259b808dbdbef95",
+    "gemini__NEOD__Q016__r3": "29a777a3c410be59635813bb6847a25cba703fe5f027ebccc259b808dbdbef95",
+    "gemini__NEOD__Q017__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q017__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q017__r3": "29a777a3c410be59635813bb6847a25cba703fe5f027ebccc259b808dbdbef95",
+    "gemini__NEOD__Q018__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q018__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q018__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q019__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q019__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q019__r3": "29a777a3c410be59635813bb6847a25cba703fe5f027ebccc259b808dbdbef95",
+    "gemini__NEOD__Q020__r1": "29a777a3c410be59635813bb6847a25cba703fe5f027ebccc259b808dbdbef95",
+    "gemini__NEOD__Q020__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__NEOD__Q020__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q001__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q001__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q001__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q002__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q002__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q002__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q003__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q003__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q003__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q004__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q004__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q004__r3": "29a777a3c410be59635813bb6847a25cba703fe5f027ebccc259b808dbdbef95",
+    "gemini__TEXT__Q005__r1": "29a777a3c410be59635813bb6847a25cba703fe5f027ebccc259b808dbdbef95",
+    "gemini__TEXT__Q005__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q005__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q006__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q006__r2": "29a777a3c410be59635813bb6847a25cba703fe5f027ebccc259b808dbdbef95",
+    "gemini__TEXT__Q006__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q007__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q007__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q007__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q008__r1": "29a777a3c410be59635813bb6847a25cba703fe5f027ebccc259b808dbdbef95",
+    "gemini__TEXT__Q008__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q008__r3": "29a777a3c410be59635813bb6847a25cba703fe5f027ebccc259b808dbdbef95",
+    "gemini__TEXT__Q009__r1": "29a777a3c410be59635813bb6847a25cba703fe5f027ebccc259b808dbdbef95",
+    "gemini__TEXT__Q009__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q009__r3": "29a777a3c410be59635813bb6847a25cba703fe5f027ebccc259b808dbdbef95",
+    "gemini__TEXT__Q010__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q010__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q010__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q011__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q011__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q011__r3": "29a777a3c410be59635813bb6847a25cba703fe5f027ebccc259b808dbdbef95",
+    "gemini__TEXT__Q012__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q012__r2": "29a777a3c410be59635813bb6847a25cba703fe5f027ebccc259b808dbdbef95",
+    "gemini__TEXT__Q012__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q013__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q013__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q013__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q014__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q014__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q014__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q015__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q015__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q015__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q016__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q016__r2": "29a777a3c410be59635813bb6847a25cba703fe5f027ebccc259b808dbdbef95",
+    "gemini__TEXT__Q016__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q017__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q017__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q017__r3": "29a777a3c410be59635813bb6847a25cba703fe5f027ebccc259b808dbdbef95",
+    "gemini__TEXT__Q018__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q018__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q018__r3": "29a777a3c410be59635813bb6847a25cba703fe5f027ebccc259b808dbdbef95",
+    "gemini__TEXT__Q019__r1": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q019__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q019__r3": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q020__r1": "29a777a3c410be59635813bb6847a25cba703fe5f027ebccc259b808dbdbef95",
+    "gemini__TEXT__Q020__r2": "d660e6e37212410d3e1c526b11a8034bb7fbf2081ee9b4fae110ae7f4f2ad6da",
+    "gemini__TEXT__Q020__r3": "29a777a3c410be59635813bb6847a25cba703fe5f027ebccc259b808dbdbef95"
+  },
+  "provenance_note": "145 Gemini observations were retained; 35 were collected later through Vertex. Collection differences remain in original records and provenance."
 }

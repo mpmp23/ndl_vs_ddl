@@ -1,0 +1,10 @@
+condition,gold,total,Entailment,Contradiction,NotMentioned,Failure
+TEXT,Entailment,126,125,0,0,1
+TEXT,Contradiction,126,0,126,0,0
+TEXT,NotMentioned,108,7,61,39,1
+DDL,Entailment,126,119,0,7,0
+DDL,Contradiction,126,0,124,0,2
+DDL,NotMentioned,108,0,3,105,0
+NEOD,Entailment,126,111,0,15,0
+NEOD,Contradiction,126,0,118,5,3
+NEOD,NotMentioned,108,0,4,104,0
