@@ -2949,10 +2949,10 @@
   "collection_complete": true,
   "observed_no_answer_outcomes": 1,
   "provenance": {
-    "generated_at_utc": "2026-12-25T03:22:43.226003+00:00",
+    "generated_at_utc": "2026-12-25T04:07:17.853867+00:00",
     "source_paper": "/Users/madeleinepelli/Documents/research/ndl_vs_ddl/symbolic_tools/results/provenance/source_paper.pdf",
     "source_paper_sha256": "9b022c5886aae8d64ec318c6e8d6dad0fc40bed5c8ed5f42a3cd583c4a6839a8",
-    "analysis_script_sha256": "e76d2343057ccd26f916f966ae44489a2d3528aa70acdcd3baef842b1c444297",
+    "analysis_script_sha256": "ccd5ffcd7656f67ee4a71d999db3570f514c39a4a30f2384bdc9b53e43762162",
     "original_inventory_sha256": "2db20703b155c66aa8087029d4a9cf7154fa2ba62423e5e04caf979919dafff8",
     "record_checksums_sha256": "197d1cbb3ed80721416bd82bdb66833c5cb2c03aca7ea95976e86c8313d3df5d",
     "canonical_inventory_sha256": "ca8f6c98fd9cd169f2a6d0c657ef154b4ebdfb3b90b6fb2208bee08547bc7f96",

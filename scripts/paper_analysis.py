@@ -348,7 +348,7 @@ def save_outputs(destination, analysis):
     for key in ('table4','table5','table6','table7','errors_by_label','pooled_scores'):
         rows = analysis[key]
         with (tables / (key + '.csv')).open('w', newline='') as handle:
-            writer = csv.DictWriter(handle, fieldnames=list(rows[0]))
+            writer = csv.DictWriter(handle, fieldnames=list(rows[0]), lineterminator='\n')
             writer.writeheader();writer.writerows(rows)
 
 
